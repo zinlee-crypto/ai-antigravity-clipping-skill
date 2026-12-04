@@ -1,0 +1,30 @@
+{
+  "video": "source.mp4",
+  "style": {
+    "accent": "#FFD43B",
+    "words_per_line": 3,
+    "uppercase": false,
+    "hook": true
+  },
+  "clips": [
+    {
+      "id": "01",
+      "start": 754.2,
+      "end": 801.9,
+      "hook": "TRAIN FOR ZERO SURPRISES",
+      "title": "Astronauts train so nothing surprises them",
+      "caption": "astronaut training for zero surprises #space #nasa #podcast",
+      "reframe": "crop",
+      "focus_x": 0.5
+    },
+    {
+      "id": "02",
+      "start": 218.0,
+      "end": 254.5,
+      "hook": "SAVE THE CREW, NOT THE MISSION",
+      "title": "Save the crew, not the mission",
+      "caption": "save the crew not the mission #space #interview #podcast",
+      "reframe": "fit"
+    }
+  ]
+}
