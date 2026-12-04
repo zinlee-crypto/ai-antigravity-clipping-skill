@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+projects/*/out/
+projects/*/source.mp4
+projects/*/video.mp4
+projects/*/*.mp4
+selftest-contact-sheet.jpg
+.DS_Store
