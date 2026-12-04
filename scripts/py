@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Run a script with the skill venv python when it exists, else system python3.
+VENV_PY="$HOME/.antigravity-clipping/venv/bin/python"
+if [ -x "$VENV_PY" ]; then
+  exec "$VENV_PY" "$@"
+fi
+exec python3 "$@"
