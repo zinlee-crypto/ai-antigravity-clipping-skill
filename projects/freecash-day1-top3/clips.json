@@ -1,0 +1,44 @@
+{
+  "video": "source.mp4",
+  "style": {
+    "accent": "#FFD43B",
+    "words_per_line": 3,
+    "uppercase": false,
+    "hook": true
+  },
+  "clips": [
+    {
+      "id": "05",
+      "start": 0.0,
+      "end": 26.733,
+      "hook": "Freecash Santa faces 1M Scoville curry",
+      "title": "Santa vs a 1 Million Scoville Curry?!",
+      "caption": "A whole 1 million Scoville curry for the Freecash Christmas Express?! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream to see what happens next! #freecash #ChristmasExpress #spicychallenge",
+      "reframe": "crop",
+      "focus_x": 0.65,
+      "tighten": false
+    },
+    {
+      "id": "08",
+      "start": 26.733,
+      "end": 57.283,
+      "hook": "Freecash Santa is not ready",
+      "title": "Santa Is NOT Ready for This Night",
+      "caption": "After a huge day on the Freecash Christmas Express, Santa still has one more challenge tonight. 24 cities in 24 days, $100,000 total prize pool. Watch the livestream to follow the journey! #freecash #ChristmasExpress",
+      "reframe": "crop",
+      "focus_x": 0.62,
+      "tighten": false
+    },
+    {
+      "id": "01",
+      "start": 57.283,
+      "end": 74.083,
+      "hook": "Freecash Santa's sweaty confession",
+      "title": "Santa's Sweaty Confession on Day One",
+      "caption": "Day one of the Freecash Christmas Express and Santa is already feeling the heat! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream for more moments like this! #freecash #ChristmasExpress",
+      "reframe": "crop",
+      "focus_x": 0.65,
+      "tighten": false
+    }
+  ]
+}
