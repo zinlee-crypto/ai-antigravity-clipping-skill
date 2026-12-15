@@ -1,0 +1,56 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "words_per_line": 3,
+  "uppercase": false,
+  "hook": true,
+  "watermark": "🎄 Freecash Christmas Express"
+ },
+ "clips": [
+  {
+   "id": "06",
+   "start": 0.0,
+   "end": 21.8,
+   "hook": "This livestream never really stops",
+   "title": "Live for More Than 500 Hours 🎅",
+   "caption": "Benji and Max will be live for more than 500 hours, so tune in whenever you are bored! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "fit",
+   "focus_x": 0.5,
+   "tighten": false
+  },
+  {
+   "id": "07",
+   "start": 36.0,
+   "end": 57.4,
+   "hook": "Day one already broke Santa",
+   "title": "Santa Froze All Night on Day One 🎅",
+   "caption": "Day one and Benji is already exhausted after freezing all night! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.55,
+   "tighten": false
+  },
+  {
+   "id": "08",
+   "start": 63.1,
+   "end": 78.0,
+   "hook": "Why is Santa just standing there?",
+   "title": "Why Is Santa Standing There All Creepy? 🎅",
+   "caption": "Santa is standing there all creepy, then asks if you want to see his armpits! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.55,
+   "tighten": false
+  },
+  {
+   "id": "09",
+   "start": 88.8,
+   "end": 106.5,
+   "hook": "Santa is doing curry math",
+   "title": "Santa Weighs the Curry Aftermath 🎅",
+   "caption": "Benji could eat the curry, but he is thinking hard about the aftermath! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.65,
+   "tighten": false
+  }
+ ]
+}
