@@ -1,0 +1,22 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "hook": true,
+  "uppercase": true,
+  "words_per_line": 3
+ },
+ "clips": [
+  {
+   "id": "23",
+   "start": 0.0,
+   "end": 13.2,
+   "hook": "Zizou ate it with his hands?!",
+   "title": "Zizou Ate the Burrito Bowl With His Hands",
+   "caption": "Zizou really ate the burrito bowl with his hands. Follow Benji through 24 cities in 24 days on the Freecash Christmas Express livestream, support Santa, and you could be the next Freecash user he visits. $100,000 prize pool, and every donation for Panama earthquake relief is doubled by Freecash. #Freecash #24CitiesIn24Days #Charity",
+   "reframe": "crop",
+   "focus_x": 0.55,
+   "tighten": true
+  }
+ ]
+}
