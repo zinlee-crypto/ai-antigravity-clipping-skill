@@ -1,0 +1,22 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "hook": true,
+  "uppercase": true,
+  "words_per_line": 3
+ },
+ "clips": [
+  {
+   "id": "22",
+   "start": 0.0,
+   "end": 19.5,
+   "hook": "24 days in this Santa suit?",
+   "title": "Santa Has to Wear This for 24 Days",
+   "caption": "Benji has to wear the Santa outfit for 24 days, and Max already knows how that ends. Follow the livestream through 24 cities in 24 days, support Santa, and you could be the next Freecash user he visits. $100,000 prize pool, and every donation for Panama earthquake relief is doubled by Freecash. #Freecash #24CitiesIn24Days #Charity",
+   "reframe": "crop",
+   "focus_x": 0.48,
+   "tighten": true
+  }
+ ]
+}
