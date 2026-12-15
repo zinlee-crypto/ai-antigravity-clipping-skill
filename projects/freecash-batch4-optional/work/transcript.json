@@ -1,0 +1,356 @@
+{
+ "segments": [
+  {
+   "start": 0.24,
+   "end": 2.74,
+   "text": "King General Bitrate Manager reporting for duty."
+  },
+  {
+   "start": 5.68,
+   "end": 7.76,
+   "text": "I'm excited to see how many we've got."
+  },
+  {
+   "start": 8.9,
+   "end": 9.62,
+   "text": "Connection lost."
+  },
+  {
+   "start": 12.94,
+   "end": 16.4,
+   "text": "Is Zizou still here? Zizou is still with us, but he's not with us in the car."
+  },
+  {
+   "start": 17.62,
+   "end": 18.74,
+   "text": "Thanks for watching!"
+  },
+  {
+   "start": 19.14,
+   "end": 26.4,
+   "text": "This is the most bizarre set up of laps you've ever seen."
+  },
+  {
+   "start": 26.4,
+   "end": 27.72,
+   "text": "Okay, look at these lamps."
+  },
+  {
+   "start": 28.1,
+   "end": 30.6,
+   "text": "We just showed up in this random restaurant."
+  }
+ ],
+ "words": [
+  {
+   "start": 0.24,
+   "end": 0.5,
+   "word": "King"
+  },
+  {
+   "start": 0.5,
+   "end": 0.94,
+   "word": "General"
+  },
+  {
+   "start": 0.94,
+   "end": 1.36,
+   "word": "Bitrate"
+  },
+  {
+   "start": 1.36,
+   "end": 1.82,
+   "word": "Manager"
+  },
+  {
+   "start": 1.82,
+   "end": 2.16,
+   "word": "reporting"
+  },
+  {
+   "start": 2.16,
+   "end": 2.48,
+   "word": "for"
+  },
+  {
+   "start": 2.48,
+   "end": 2.74,
+   "word": "duty."
+  },
+  {
+   "start": 5.68,
+   "end": 6.2,
+   "word": "I'm"
+  },
+  {
+   "start": 6.2,
+   "end": 6.72,
+   "word": "excited"
+  },
+  {
+   "start": 6.72,
+   "end": 6.96,
+   "word": "to"
+  },
+  {
+   "start": 6.96,
+   "end": 7.14,
+   "word": "see"
+  },
+  {
+   "start": 7.14,
+   "end": 7.24,
+   "word": "how"
+  },
+  {
+   "start": 7.24,
+   "end": 7.38,
+   "word": "many"
+  },
+  {
+   "start": 7.38,
+   "end": 7.74,
+   "word": "we've"
+  },
+  {
+   "start": 7.74,
+   "end": 7.76,
+   "word": "got."
+  },
+  {
+   "start": 8.9,
+   "end": 9.16,
+   "word": "Connection"
+  },
+  {
+   "start": 9.16,
+   "end": 9.62,
+   "word": "lost."
+  },
+  {
+   "start": 12.94,
+   "end": 13.34,
+   "word": "Is"
+  },
+  {
+   "start": 13.34,
+   "end": 13.64,
+   "word": "Zizou"
+  },
+  {
+   "start": 13.64,
+   "end": 13.86,
+   "word": "still"
+  },
+  {
+   "start": 13.86,
+   "end": 14.08,
+   "word": "here?"
+  },
+  {
+   "start": 14.22,
+   "end": 14.48,
+   "word": "Zizou"
+  },
+  {
+   "start": 14.48,
+   "end": 14.62,
+   "word": "is"
+  },
+  {
+   "start": 14.62,
+   "end": 14.8,
+   "word": "still"
+  },
+  {
+   "start": 14.8,
+   "end": 14.96,
+   "word": "with"
+  },
+  {
+   "start": 14.96,
+   "end": 15.14,
+   "word": "us,"
+  },
+  {
+   "start": 15.16,
+   "end": 15.32,
+   "word": "but"
+  },
+  {
+   "start": 15.32,
+   "end": 15.5,
+   "word": "he's"
+  },
+  {
+   "start": 15.5,
+   "end": 15.66,
+   "word": "not"
+  },
+  {
+   "start": 15.66,
+   "end": 15.84,
+   "word": "with"
+  },
+  {
+   "start": 15.84,
+   "end": 15.98,
+   "word": "us"
+  },
+  {
+   "start": 15.98,
+   "end": 16.1,
+   "word": "in"
+  },
+  {
+   "start": 16.1,
+   "end": 16.24,
+   "word": "the"
+  },
+  {
+   "start": 16.24,
+   "end": 16.4,
+   "word": "car."
+  },
+  {
+   "start": 17.62,
+   "end": 17.62,
+   "word": "Thanks"
+  },
+  {
+   "start": 17.62,
+   "end": 18.68,
+   "word": "for"
+  },
+  {
+   "start": 18.68,
+   "end": 18.74,
+   "word": "watching!"
+  },
+  {
+   "start": 19.14,
+   "end": 19.74,
+   "word": "This"
+  },
+  {
+   "start": 19.74,
+   "end": 19.96,
+   "word": "is"
+  },
+  {
+   "start": 19.96,
+   "end": 20.3,
+   "word": "the"
+  },
+  {
+   "start": 20.3,
+   "end": 20.5,
+   "word": "most"
+  },
+  {
+   "start": 20.5,
+   "end": 21.5,
+   "word": "bizarre"
+  },
+  {
+   "start": 21.5,
+   "end": 23.14,
+   "word": "set"
+  },
+  {
+   "start": 23.14,
+   "end": 23.32,
+   "word": "up"
+  },
+  {
+   "start": 23.32,
+   "end": 23.58,
+   "word": "of"
+  },
+  {
+   "start": 23.58,
+   "end": 23.82,
+   "word": "lamps"
+  },
+  {
+   "start": 23.82,
+   "end": 24.7,
+   "word": "you've"
+  },
+  {
+   "start": 24.7,
+   "end": 24.9,
+   "word": "ever"
+  },
+  {
+   "start": 24.9,
+   "end": 26.4,
+   "word": "seen."
+  },
+  {
+   "start": 26.4,
+   "end": 26.9,
+   "word": "Okay,"
+  },
+  {
+   "start": 27.0,
+   "end": 27.1,
+   "word": "look"
+  },
+  {
+   "start": 27.1,
+   "end": 27.2,
+   "word": "at"
+  },
+  {
+   "start": 27.2,
+   "end": 27.36,
+   "word": "these"
+  },
+  {
+   "start": 27.36,
+   "end": 27.72,
+   "word": "lamps."
+  },
+  {
+   "start": 28.1,
+   "end": 28.62,
+   "word": "We"
+  },
+  {
+   "start": 28.62,
+   "end": 29.14,
+   "word": "just"
+  },
+  {
+   "start": 29.14,
+   "end": 29.34,
+   "word": "showed"
+  },
+  {
+   "start": 29.34,
+   "end": 29.48,
+   "word": "up"
+  },
+  {
+   "start": 29.48,
+   "end": 29.56,
+   "word": "in"
+  },
+  {
+   "start": 29.56,
+   "end": 29.7,
+   "word": "this"
+  },
+  {
+   "start": 29.7,
+   "end": 29.96,
+   "word": "random"
+  },
+  {
+   "start": 29.96,
+   "end": 30.6,
+   "word": "restaurant."
+  }
+ ]
+}
