@@ -49,6 +49,7 @@ PlayResY: {H}
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,DejaVu Sans,64,&H00FFFFFF,{accent_ass},&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,60,60,430,1
 Style: Hook,DejaVu Sans,58,&H00000000,&H00000000,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,260,1
+Style: WM,DejaVu Sans,44,&H00FFFFFF,&H00FFFFFF,&H80202020,&H80202020,-1,0,0,0,100,100,0,0,3,14,0,8,60,60,90,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -87,6 +88,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         # highlight: colour the whole group in white; the spoken-word karaoke
         # sweep is approximated by the group timing (one group = one beat).
         events.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Cap,,0,0,0,,{' '.join(parts)}")
+    wm = style.get("watermark", "Freecash Christmas Express")
+    if wm:
+        wm = str(wm).replace("{", "").replace("}", "")
+        events.append(f"Dialogue: 2,{ass_time(0)},{ass_time(dur)},WM,,0,0,0,,{wm}")
     if style.get("hook", True) and clip.get("hook"):
         hook = clip["hook"].upper().replace("{", "").replace("}", "")
         events.append(f"Dialogue: 1,{ass_time(0)},{ass_time(min(3.5, dur))},Hook,,0,0,0,,{hook}")
