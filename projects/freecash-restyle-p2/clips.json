@@ -1,0 +1,67 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "words_per_line": 3,
+  "uppercase": false,
+  "hook": true,
+  "watermark": "🎄 Freecash Christmas Express"
+ },
+ "clips": [
+  {
+   "id": "01",
+   "start": 1.5,
+   "end": 18.4,
+   "hook": "Why is nobody reacting to Santa?",
+   "title": "Nobody in NYC Is Shocked to See Santa 🎅",
+   "caption": "Benji cannot believe nobody is shocked to see the real Santa Claus! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.85,
+   "tighten": false
+  },
+  {
+   "id": "02",
+   "start": 22.1,
+   "end": 40.4,
+   "hook": "Santa just made a huge announcement",
+   "title": "Santa's Historic Freecash Announcement 🎅",
+   "caption": "Benji kicks off one of the craziest events in history on the Freecash Christmas Express! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "fit",
+   "focus_x": 0.5,
+   "tighten": false
+  },
+  {
+   "id": "03",
+   "start": 45.6,
+   "end": 68.4,
+   "hook": "Should Santa finish this curry?",
+   "title": "Santa's Stomach Is Already Burning 🎅",
+   "caption": "Benji can already feel the curry burning, but Santa is not giving up! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.65,
+   "tighten": false
+  },
+  {
+   "id": "04",
+   "start": 68.4,
+   "end": 90.7,
+   "hook": "Max gave Santa one challenge",
+   "title": "Max Is Peer Pressuring Santa Again 🎅",
+   "caption": "Max is always peer pressuring Benji into talking to random strangers! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.7,
+   "tighten": false
+  },
+  {
+   "id": "05",
+   "start": 96.2,
+   "end": 114.2,
+   "hook": "Santa just tasted something horrifying",
+   "title": "Santa Says This Curry Is Not Food 🎅",
+   "caption": "One bite and Benji says this curry is not food at all! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.7,
+   "tighten": false
+  }
+ ]
+}
