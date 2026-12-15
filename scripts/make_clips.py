@@ -47,9 +47,9 @@ PlayResY: {H}
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,DejaVu Sans,64,&H00FFFFFF,{accent_ass},&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,6,0,2,60,60,430,1
-Style: Hook,DejaVu Sans,58,&H00000000,&H00000000,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,260,1
-Style: WM,DejaVu Sans,44,&H00FFFFFF,&H00FFFFFF,&H80202020,&H80202020,-1,0,0,0,100,100,0,0,3,14,0,8,60,60,90,1
+Style: Cap,DejaVu Sans,88,&H00FFFFFF,{accent_ass},&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,8,0,2,50,50,330,1
+Style: Hook,DejaVu Sans,76,&H0000E5FF,&H0000E5FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,8,50,50,215,1
+Style: WM,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H80141414,&H80141414,-1,0,0,0,100,100,0,0,3,16,0,8,60,60,80,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -77,7 +77,6 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             groups[i + 1].insert(0, g.pop())
         fixed.append(g)
     for g in fixed:
-        start = g[0]["start"] - clip["start"]; end = g[-1]["end"] - clip["start"]
         parts = []
         for w in g:
             txt = w["word"].strip()
@@ -85,19 +84,23 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 txt = txt.upper()
             txt = txt.replace("\\", "").replace("{", "").replace("}", "")
             parts.append(txt)
-        # highlight: colour the whole group in white; the spoken-word karaoke
-        # sweep is approximated by the group timing (one group = one beat).
-        events.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Cap,,0,0,0,,{' '.join(parts)}")
-    wm = style.get("watermark", "Freecash Christmas Express")
+        # karaoke: white bold group, the word being spoken turns yellow,
+        # synced word by word from the transcript timings.
+        for i, w in enumerate(g):
+            start = max(w["start"] - clip["start"], 0.0)
+            nxt = g[i + 1]["start"] if i + 1 < len(g) else w["end"]
+            end = max(nxt - clip["start"], start + 0.05)
+            line = " ".join(
+                ("{\\c&H0000E5FF&}" + t + "{\\c&H00FFFFFF&}") if j == i else t
+                for j, t in enumerate(parts))
+            events.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Cap,,0,0,0,,{line}")
+    wm = style.get("watermark", "\U0001F384 Freecash Christmas Express")
     if wm:
         wm = str(wm).replace("{", "").replace("}", "")
         events.append(f"Dialogue: 2,{ass_time(0)},{ass_time(dur)},WM,,0,0,0,,{wm}")
     if style.get("hook", True) and clip.get("hook"):
         hook = clip["hook"].upper().replace("{", "").replace("}", "")
-        events.append(f"Dialogue: 1,{ass_time(0)},{ass_time(min(3.5, dur))},Hook,,0,0,0,,{hook}")
-        if dur > 40:
-            mid = dur / 2
-            events.append(f"Dialogue: 1,{ass_time(mid)},{ass_time(mid + 2)},Hook,,0,0,0,,{hook}")
+        events.append(f"Dialogue: 1,{ass_time(0)},{ass_time(min(3.0, dur))},Hook,,0,0,0,,{hook}")
     with open(path, "w", encoding="utf-8") as f:
         f.write(header + "\n".join(events) + "\n")
 
@@ -126,11 +129,14 @@ def video_filter(clip, sw, sh, ass_path):
             else:
                 x, y = 0, (sh - ch) // 2
         vf = f"[0:v]crop={cw}:{ch}:{x}:{y},scale={W}:{H}[base]"
+    # black bar over the bottom strip so the source livestream overlay
+    # (gift goal / city ticker) never shows; captions render above it.
+    vf += f";[base]drawbox=x=0:y={H-300}:w={W}:h=300:color=black@0.92:t=fill[bar]"
     if ass_path:
         esc = ass_path.replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'")
-        vf += f";[base]ass='{esc}'[vout]"
+        vf += f";[bar]ass='{esc}'[vout]"
     else:
-        vf += ";[base]null[vout]"
+        vf += ";[bar]null[vout]"
     return vf
 
 def main():
@@ -204,10 +210,8 @@ def main():
         run(["ffmpeg", "-y", "-ss", "1", "-i", out_file, "-frames:v", "1", "-vf", "scale=270:480", fp])
         previews.append(fp)
         warnings = []
-        if dur < 15:
-            warnings.append("clip is under 15 seconds")
-        if dur > 60:
-            warnings.append("clip is over 60 seconds - keep at 60 or less when any music or footage is not the user's own")
+        if dur < 14 or dur > 23:
+            warnings.append(f"clip is {dur:.1f}s - Freecash style requires 14-23 seconds")
         manifest["clips"].append({
             "id": cid, "file": os.path.basename(out_file), "duration_s": round(dur, 1),
             "size_bytes": os.path.getsize(out_file), "hook": clip.get("hook", ""),
