@@ -1,0 +1,134 @@
+{
+ "words": [
+  {
+   "word": "Who",
+   "start": 0.5,
+   "end": 0.94
+  },
+  {
+   "word": "are",
+   "start": 0.94,
+   "end": 1.04
+  },
+  {
+   "word": "you?",
+   "start": 1.04,
+   "end": 1.28
+  },
+  {
+   "word": "Why",
+   "start": 1.68,
+   "end": 1.92
+  },
+  {
+   "word": "are",
+   "start": 1.92,
+   "end": 2.02
+  },
+  {
+   "word": "you",
+   "start": 2.02,
+   "end": 2.12
+  },
+  {
+   "word": "following",
+   "start": 2.12,
+   "end": 2.36
+  },
+  {
+   "word": "me?",
+   "start": 2.36,
+   "end": 2.82
+  },
+  {
+   "word": "You",
+   "start": 3.92,
+   "end": 4.08
+  },
+  {
+   "word": "guys",
+   "start": 4.08,
+   "end": 4.2
+  },
+  {
+   "word": "want",
+   "start": 4.2,
+   "end": 4.34
+  },
+  {
+   "word": "to",
+   "start": 4.34,
+   "end": 4.38
+  },
+  {
+   "word": "see",
+   "start": 4.38,
+   "end": 4.48
+  },
+  {
+   "word": "my",
+   "start": 4.48,
+   "end": 4.6
+  },
+  {
+   "word": "armpits?",
+   "start": 4.6,
+   "end": 5.02
+  },
+  {
+   "word": "I",
+   "start": 14.16,
+   "end": 14.3
+  },
+  {
+   "word": "got",
+   "start": 14.3,
+   "end": 14.42
+  },
+  {
+   "word": "the",
+   "start": 14.42,
+   "end": 14.58
+  },
+  {
+   "word": "sweatiest",
+   "start": 14.58,
+   "end": 14.9
+  },
+  {
+   "word": "armpits.",
+   "start": 14.9,
+   "end": 15.3
+  },
+  {
+   "word": "Oh",
+   "start": 16.34,
+   "end": 16.62
+  },
+  {
+   "word": "I",
+   "start": 16.62,
+   "end": 16.72
+  },
+  {
+   "word": "need",
+   "start": 16.72,
+   "end": 16.84
+  },
+  {
+   "word": "to",
+   "start": 16.84,
+   "end": 17.0
+  },
+  {
+   "word": "air",
+   "start": 17.0,
+   "end": 17.14
+  },
+  {
+   "word": "out.",
+   "start": 17.14,
+   "end": 17.48
+  }
+ ]
+}
