@@ -1,0 +1,134 @@
+{
+ "words": [
+  {
+   "word": "I",
+   "start": 0.05,
+   "end": 0.05
+  },
+  {
+   "word": "have",
+   "start": 0.05,
+   "end": 0.19
+  },
+  {
+   "word": "like",
+   "start": 0.19,
+   "end": 1.29
+  },
+  {
+   "word": "four",
+   "start": 1.29,
+   "end": 1.63
+  },
+  {
+   "word": "layers,",
+   "start": 1.63,
+   "end": 2.01
+  },
+  {
+   "word": "bro.",
+   "start": 2.01,
+   "end": 2.25
+  },
+  {
+   "word": "I'm",
+   "start": 2.75,
+   "end": 3.05
+  },
+  {
+   "word": "literally",
+   "start": 3.05,
+   "end": 3.27
+  },
+  {
+   "word": "sweating.",
+   "start": 3.27,
+   "end": 3.69
+  },
+  {
+   "word": "Are",
+   "start": 4.27,
+   "end": 4.33
+  },
+  {
+   "word": "you",
+   "start": 4.33,
+   "end": 4.45
+  },
+  {
+   "word": "cold?",
+   "start": 4.45,
+   "end": 4.63
+  },
+  {
+   "word": "No,",
+   "start": 5.07,
+   "end": 5.39
+  },
+  {
+   "word": "I'm",
+   "start": 5.51,
+   "end": 5.53
+  },
+  {
+   "word": "good.",
+   "start": 5.53,
+   "end": 5.69
+  },
+  {
+   "word": "Because",
+   "start": 5.83,
+   "end": 5.93
+  },
+  {
+   "word": "I'm",
+   "start": 5.93,
+   "end": 6.09
+  },
+  {
+   "word": "actually",
+   "start": 6.09,
+   "end": 6.21
+  },
+  {
+   "word": "sweating.",
+   "start": 6.21,
+   "end": 6.61
+  },
+  {
+   "word": "Look",
+   "start": 7.99,
+   "end": 8.31
+  },
+  {
+   "word": "at",
+   "start": 8.31,
+   "end": 8.41
+  },
+  {
+   "word": "this.",
+   "start": 8.41,
+   "end": 8.57
+  },
+  {
+   "word": "There's",
+   "start": 8.67,
+   "end": 8.73
+  },
+  {
+   "word": "a",
+   "start": 8.73,
+   "end": 8.73
+  },
+  {
+   "word": "large",
+   "start": 8.73,
+   "end": 8.85
+  },
+  {
+   "word": "bus.",
+   "start": 8.85,
+   "end": 9.15
+  }
+ ]
+}
