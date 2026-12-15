@@ -1,0 +1,67 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "words_per_line": 3,
+  "uppercase": false,
+  "hook": true,
+  "watermark": "🎄 Freecash Christmas Express"
+ },
+ "clips": [
+  {
+   "id": "02",
+   "start": 0.0,
+   "end": 21.25,
+   "hook": "FIVE GHOST PEPPERS, ZERO VISIBLE?",
+   "title": "🎅 Five Ghost Peppers... But Where Are They?",
+   "caption": "Five ghost peppers, eating magma, and Santa cannot even see them on the Freecash Christmas Express! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days, $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.6,
+   "tighten": false
+  },
+  {
+   "id": "03",
+   "start": 21.25,
+   "end": 42.1,
+   "hook": "SANTA PROMISED HE WAS GOOD",
+   "title": "🎅 Don't Threaten Santa With a Good Time",
+   "caption": "Benji promised he was good this year on the Freecash Christmas Express, and his warning to Max is perfect! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days, $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.46,
+   "tighten": false
+  },
+  {
+   "id": "04",
+   "start": 42.1,
+   "end": 57.5,
+   "hook": "WHO DRINKS COFFEE AT 7PM?",
+   "title": "🎅 Santa's 5:30PM Coffee Defense",
+   "caption": "Max cannot believe the coffee timing, but Benji's Freecash Christmas Express defense is airtight! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days, $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.75,
+   "tighten": false
+  },
+  {
+   "id": "05",
+   "start": 57.5,
+   "end": 74.05,
+   "hook": "KING GENERAL BITRATE MANAGER REPORTING",
+   "title": "🎅 King General Bitrate Manager Reporting",
+   "caption": "King General Bitrate Manager is reporting for duty on the Freecash Christmas Express, and Zizou is still with the crew! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days, $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.4,
+   "tighten": false
+  },
+  {
+   "id": "06",
+   "start": 74.05,
+   "end": 89.05,
+   "hook": "THREE PEPPERS FOR ONE CERTIFICATE?",
+   "title": "🎅 Santa vs the Three-Pepper Certificate",
+   "caption": "The meal hides all three peppers and Benji wants no part of it on the Freecash Christmas Express! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days, $100,000 prize pool. #freecash #christmasexpress #santa #benji",
+   "reframe": "crop",
+   "focus_x": 0.65,
+   "tighten": false
+  }
+ ]
+}
