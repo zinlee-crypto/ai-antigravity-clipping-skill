@@ -1,0 +1,23 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "hook": true,
+  "uppercase": true,
+  "words_per_line": 3,
+  "freecash_v2": true
+ },
+ "clips": [
+  {
+   "id": "29",
+   "start": 0.0,
+   "end": 14.4,
+   "hook": "Four layers and sweating?!",
+   "title": "\ud83c\udf85 Santa Was Sweating Through Four Layers",
+   "caption": "Benji was wearing four layers and literally sweating, then insisted he was not cold. Watch the Freecash Christmas Express livestream through 24 cities in 24 days, support Santa, and you could be the next Freecash user he visits. $100,000 prize pool, and every donation for Panama earthquake relief is doubled by Freecash. #freecash #christmasexpress #santa #benji #Charity",
+   "reframe": "crop",
+   "focus_x": 0.46,
+   "tighten": true
+  }
+ ]
+}
