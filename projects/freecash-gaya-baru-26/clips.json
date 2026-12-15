@@ -1,0 +1,23 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "hook": true,
+  "uppercase": true,
+  "words_per_line": 3,
+  "freecash_v2": true
+ },
+ "clips": [
+  {
+   "id": "26",
+   "start": 0.0,
+   "end": 14.2,
+   "hook": "Santa already knows your wish?!",
+   "title": "\ud83c\udf85 Santa Does Not Want to Talk to Strangers",
+   "caption": "Max keeps peer-pressuring Santa into talking to random strangers, but Benji already knows everyone's wishes. Watch the Freecash Christmas Express livestream through 24 cities in 24 days, support Santa, and you could be the next Freecash user he visits. $100,000 prize pool, and every donation for Panama earthquake relief is doubled by Freecash. #freecash #christmasexpress #santa #benji #Charity",
+   "reframe": "crop",
+   "focus_x": 0.42,
+   "tighten": true
+  }
+ ]
+}
