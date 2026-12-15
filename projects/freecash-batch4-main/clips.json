@@ -1,0 +1,55 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "words_per_line": 3,
+  "uppercase": false,
+  "hook": true
+ },
+ "clips": [
+  {
+   "id": "01",
+   "start": 0.0,
+   "end": 15.8,
+   "hook": "Freecash Santa raps about iguanas and bananas",
+   "title": "Santa's Banana Iguana Freestyle",
+   "caption": "Benji's Freecash Christmas Express freestyle went from fries in the bag to iguanas eating bananas! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream and cheer Santa on! #freecash #ChristmasExpress",
+   "reframe": "crop",
+   "focus_x": 0.62,
+   "tighten": false
+  },
+  {
+   "id": "02",
+   "start": 15.8,
+   "end": 37.1,
+   "hook": "Freecash Santa faces five invisible ghost peppers",
+   "title": "Five Ghost Peppers... But Where Are They?",
+   "caption": "Five ghost peppers, eating magma, and Santa cannot even see them on the Freecash Christmas Express! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream to see Benji take on the challenge! #freecash #ChristmasExpress #spicychallenge",
+   "reframe": "crop",
+   "focus_x": 0.6,
+   "tighten": false
+  },
+  {
+   "id": "03",
+   "start": 37.1,
+   "end": 58.2,
+   "hook": "Freecash Santa says do not threaten him with a good time",
+   "title": "Don't Threaten Santa With a Good Time",
+   "caption": "Benji promised he was good this year on the Freecash Christmas Express, so do not threaten him with a good time! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream for more Santa moments! #freecash #ChristmasExpress",
+   "reframe": "crop",
+   "focus_x": 0.46,
+   "tighten": false
+  },
+  {
+   "id": "04",
+   "start": 58.2,
+   "end": 70.2,
+   "hook": "Freecash Santa found the best fresh breeze ever",
+   "title": "The Best Fresh Breeze of All Time",
+   "caption": "That fresh breeze was the best thing of all time for Santa on the Freecash Christmas Express, even while every mic was dying! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream and cheer Benji on! #freecash #ChristmasExpress",
+   "reframe": "crop",
+   "focus_x": 0.6,
+   "tighten": false
+  }
+ ]
+}
