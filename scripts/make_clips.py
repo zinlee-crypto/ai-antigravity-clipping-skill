@@ -47,7 +47,7 @@ PlayResY: {H}
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,DejaVu Sans,88,&H00FFFFFF,{accent_ass},&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,8,0,2,50,50,330,1
+Style: Cap,DejaVu Sans,88,&H00FFFFFF,{accent_ass},&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,8,0,2,50,50,300,1
 Style: Hook,DejaVu Sans,76,&H0000E5FF,&H0000E5FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,9,0,8,50,50,215,1
 Style: WM,DejaVu Sans,46,&H00FFFFFF,&H00FFFFFF,&H80141414,&H80141414,-1,0,0,0,100,100,0,0,3,16,0,8,60,60,80,1
 
@@ -94,17 +94,40 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 ("{\\c&H0000E5FF&}" + t + "{\\c&H00FFFFFF&}") if j == i else t
                 for j, t in enumerate(parts))
             events.append(f"Dialogue: 0,{ass_time(start)},{ass_time(end)},Cap,,0,0,0,,{line}")
-    wm = style.get("watermark", "\U0001F384 Freecash Christmas Express")
-    if wm:
-        wm = str(wm).replace("{", "").replace("}", "")
-        events.append(f"Dialogue: 2,{ass_time(0)},{ass_time(dur)},WM,,0,0,0,,{wm}")
+    # watermark pill is drawn as a PNG and overlaid in video_filter;
+    # ASS text cannot render the tree emoji on the runner (tofu box).
     if style.get("hook", True) and clip.get("hook"):
         hook = clip["hook"].upper().replace("{", "").replace("}", "")
         events.append(f"Dialogue: 1,{ass_time(0)},{ass_time(min(3.0, dur))},Hook,,0,0,0,,{hook}")
     with open(path, "w", encoding="utf-8") as f:
         f.write(header + "\n".join(events) + "\n")
 
-def video_filter(clip, sw, sh, ass_path):
+def build_pill(path, text="Freecash Christmas Express"):
+    """Dark rounded pill with a drawn green tree + white bold text."""
+    from PIL import Image, ImageDraw, ImageFont
+    font = None
+    for cand in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                 "/usr/share/fonts/dejavu/DejaVuSans-Bold.ttf"):
+        if os.path.exists(cand):
+            font = ImageFont.truetype(cand, 46); break
+    if font is None:
+        font = ImageFont.load_default()
+    tmp = Image.new("RGBA", (10, 10), (0, 0, 0, 0))
+    tw = ImageDraw.Draw(tmp).textlength(text, font=font)
+    w, h = int(tw) + 150, 92
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, w - 1, h - 1], radius=h // 2, fill=(20, 20, 20, 215))
+    cx = 52
+    for i, (half, top) in enumerate([(26, 14), (20, 30), (14, 46)]):
+        d.polygon([(cx - half, top + 22), (cx + half, top + 22), (cx, top)], fill=(34, 197, 94, 255))
+    d.rectangle([cx - 4, 68, cx + 4, 80], fill=(146, 64, 14, 255))
+    d.text((92, h / 2), text, font=font, fill=(255, 255, 255, 255), anchor="lm")
+    img.save(path)
+    return path
+
+
+def video_filter(clip, sw, sh, ass_path, pill_path=None):
     mode = clip.get("reframe", "crop")
     focus = float(clip.get("focus_x", 0.5))
     if mode == "fit":
@@ -131,12 +154,18 @@ def video_filter(clip, sw, sh, ass_path):
         vf = f"[0:v]crop={cw}:{ch}:{x}:{y},scale={W}:{H}[base]"
     # black bar over the bottom strip so the source livestream overlay
     # (gift goal / city ticker) never shows; captions render above it.
-    vf += f";[base]drawbox=x=0:y={H-300}:w={W}:h=300:color=black@0.92:t=fill[bar]"
+    vf += f";[base]drawbox=x=0:y={H-480}:w={W}:h=480:color=black@0.92:t=fill[bar]"
+    if pill_path:
+        escp = pill_path.replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'")
+        vf += f";movie='{escp}'[pill];[bar][pill]overlay=(W-w)/2:64[barp]"
+        bar_label = "barp"
+    else:
+        bar_label = "bar"
     if ass_path:
         esc = ass_path.replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'")
-        vf += f";[bar]ass='{esc}'[vout]"
+        vf += f";[{bar_label}]ass='{esc}'[vout]"
     else:
-        vf += ";[bar]null[vout]"
+        vf += f";[{bar_label}]null[vout]"
     return vf
 
 def main():
@@ -159,6 +188,9 @@ def main():
     if a.transcript and os.path.exists(a.transcript):
         words = json.load(open(a.transcript, encoding="utf-8")).get("words", [])
     os.makedirs(a.out, exist_ok=True)
+    pill_path = None
+    if style.get("watermark", True):
+        pill_path = os.path.abspath(build_pill(os.path.join(a.out, ".pill.png")))
     sw, sh, fps = probe(video)
     manifest = {"source": os.path.basename(video), "clips": []}
     previews = []
@@ -173,7 +205,7 @@ def main():
         if words or clip.get("hook"):
             build_ass(clip, words, style, tmp_ass)
             ass_path = os.path.abspath(tmp_ass)
-        vf = video_filter(clip, sw, sh, ass_path)
+        vf = video_filter(clip, sw, sh, ass_path, pill_path)
 
         if a.preview:
             frames = []
