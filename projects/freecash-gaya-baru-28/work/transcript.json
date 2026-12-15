@@ -1,0 +1,134 @@
+{
+ "words": [
+  {
+   "word": "and",
+   "start": 0.0,
+   "end": 0.04
+  },
+  {
+   "word": "we",
+   "start": 0.04,
+   "end": 0.14
+  },
+  {
+   "word": "got",
+   "start": 4.52,
+   "end": 5.8
+  },
+  {
+   "word": "Santa",
+   "start": 5.8,
+   "end": 6.2
+  },
+  {
+   "word": "but",
+   "start": 6.2,
+   "end": 6.48
+  },
+  {
+   "word": "I",
+   "start": 6.48,
+   "end": 6.62
+  },
+  {
+   "word": "don't",
+   "start": 6.62,
+   "end": 6.74
+  },
+  {
+   "word": "get",
+   "start": 6.74,
+   "end": 6.9
+  },
+  {
+   "word": "like",
+   "start": 6.9,
+   "end": 7.08
+  },
+  {
+   "word": "whose",
+   "start": 7.08,
+   "end": 7.32
+  },
+  {
+   "word": "empire",
+   "start": 7.32,
+   "end": 7.64
+  },
+  {
+   "word": "is",
+   "start": 7.64,
+   "end": 7.94
+  },
+  {
+   "word": "it",
+   "start": 7.94,
+   "end": 8.7
+  },
+  {
+   "word": "the",
+   "start": 8.7,
+   "end": 9.38
+  },
+  {
+   "word": "empire",
+   "start": 9.38,
+   "end": 9.7
+  },
+  {
+   "word": "of",
+   "start": 9.7,
+   "end": 9.94
+  },
+  {
+   "word": "who",
+   "start": 9.94,
+   "end": 10.12
+  },
+  {
+   "word": "I",
+   "start": 10.12,
+   "end": 11.4
+  },
+  {
+   "word": "didn't",
+   "start": 12.22,
+   "end": 12.44
+  },
+  {
+   "word": "know",
+   "start": 12.44,
+   "end": 12.56
+  },
+  {
+   "word": "the",
+   "start": 12.56,
+   "end": 12.66
+  },
+  {
+   "word": "u",
+   "start": 12.66,
+   "end": 12.76
+  },
+  {
+   "word": ".s.",
+   "start": 12.76,
+   "end": 12.88
+  },
+  {
+   "word": "was",
+   "start": 12.92,
+   "end": 13.0
+  },
+  {
+   "word": "an",
+   "start": 13.0,
+   "end": 13.1
+  },
+  {
+   "word": "empire",
+   "start": 13.1,
+   "end": 13.76
+  }
+ ]
+}
