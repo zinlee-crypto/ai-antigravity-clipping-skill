@@ -1,0 +1,961 @@
+{
+ "segments": [
+  {
+   "start": 0.22,
+   "end": 5.18,
+   "text": "Bananas, apples, fries, put the bags in the fries, put the fries in the bag, yeah."
+  },
+  {
+   "start": 5.62,
+   "end": 6.52,
+   "text": "I like to eat iguana."
+  },
+  {
+   "start": 6.88,
+   "end": 8.5,
+   "text": "I like to eat bananas with iguanas."
+  },
+  {
+   "start": 8.8,
+   "end": 10.72,
+   "text": "Did you know that iguanas eat bananas?"
+  },
+  {
+   "start": 11.02,
+   "end": 12.42,
+   "text": "Only iguana eating banana."
+  },
+  {
+   "start": 12.92,
+   "end": 15.52,
+   "text": "Banana, banana, banana, banana, banana, banana."
+  },
+  {
+   "start": 15.94,
+   "end": 17.32,
+   "text": "Yes, five ghosts, five ghosts."
+  },
+  {
+   "start": 17.64,
+   "end": 18.02,
+   "text": "Oh."
+  },
+  {
+   "start": 18.26,
+   "end": 19.02,
+   "text": "Oh my god."
+  },
+  {
+   "start": 19.54,
+   "end": 19.78,
+   "text": "Okay."
+  },
+  {
+   "start": 21.66,
+   "end": 22.12,
+   "text": "Five ghosts?"
+  },
+  {
+   "start": 22.3,
+   "end": 23.04,
+   "text": "Five ghost peppers."
+  },
+  {
+   "start": 23.24,
+   "end": 23.82,
+   "text": "Can we see them?"
+  },
+  {
+   "start": 23.82,
+   "end": 28.8,
+   "text": "or is very invisible. Just a little joke. Eating magma. Yeah, she said five ghost peppers."
+  },
+  {
+   "start": 28.8,
+   "end": 30.6,
+   "text": "or is very invisible. Just a little joke. Eating magma. Yeah, she said five ghost peppers."
+  },
+  {
+   "start": 30.6,
+   "end": 32.92,
+   "text": "or is very invisible. Just a little joke. Eating magma. Yeah, she said five ghost peppers."
+  },
+  {
+   "start": 32.92,
+   "end": 36.92,
+   "text": "Okay, maybe we'll be a bit less than a million Scoville."
+  },
+  {
+   "start": 37.34,
+   "end": 47.34,
+   "text": "I'm my best friend, who and I are going to get to know each other really well in the next"
+  },
+  {
+   "start": 47.34,
+   "end": 47.82,
+   "text": "month."
+  },
+  {
+   "start": 48.3,
+   "end": 50.02,
+   "text": "Bro looks like pepper the frog."
+  },
+  {
+   "start": 51.48,
+   "end": 54.7,
+   "text": "I promise I was good this year."
+  },
+  {
+   "start": 55.2,
+   "end": 56.08,
+   "text": "I am a Benji."
+  },
+  {
+   "start": 56.26,
+   "end": 58.0,
+   "text": "Don't threaten me with a good time."
+  },
+  {
+   "start": 58.4,
+   "end": 64.44,
+   "text": "Okay, thank you. Oh that fresh breeze was the best thing of all time. Every mic is dying"
+  },
+  {
+   "start": 65.1,
+   "end": 65.9,
+   "text": "Let me see the stream"
+  },
+  {
+   "start": 67.24,
+   "end": 70.04,
+   "text": "Yeah, can I see the stream?"
+  }
+ ],
+ "words": [
+  {
+   "start": 0.22,
+   "end": 0.58,
+   "word": "Bananas,"
+  },
+  {
+   "start": 1.2,
+   "end": 1.2,
+   "word": "apples,"
+  },
+  {
+   "start": 1.46,
+   "end": 1.7,
+   "word": "fries,"
+  },
+  {
+   "start": 2.56,
+   "end": 2.68,
+   "word": "put"
+  },
+  {
+   "start": 2.68,
+   "end": 2.86,
+   "word": "the"
+  },
+  {
+   "start": 2.86,
+   "end": 3.16,
+   "word": "bags"
+  },
+  {
+   "start": 3.16,
+   "end": 3.34,
+   "word": "in"
+  },
+  {
+   "start": 3.34,
+   "end": 3.46,
+   "word": "the"
+  },
+  {
+   "start": 3.46,
+   "end": 3.76,
+   "word": "fries,"
+  },
+  {
+   "start": 3.84,
+   "end": 3.92,
+   "word": "put"
+  },
+  {
+   "start": 3.92,
+   "end": 4.08,
+   "word": "the"
+  },
+  {
+   "start": 4.08,
+   "end": 4.38,
+   "word": "fries"
+  },
+  {
+   "start": 4.38,
+   "end": 4.56,
+   "word": "in"
+  },
+  {
+   "start": 4.56,
+   "end": 4.72,
+   "word": "the"
+  },
+  {
+   "start": 4.72,
+   "end": 4.84,
+   "word": "bag,"
+  },
+  {
+   "start": 5.08,
+   "end": 5.18,
+   "word": "yeah."
+  },
+  {
+   "start": 5.62,
+   "end": 5.72,
+   "word": "I"
+  },
+  {
+   "start": 5.72,
+   "end": 5.88,
+   "word": "like"
+  },
+  {
+   "start": 5.88,
+   "end": 6.0,
+   "word": "to"
+  },
+  {
+   "start": 6.0,
+   "end": 6.2,
+   "word": "eat"
+  },
+  {
+   "start": 6.2,
+   "end": 6.52,
+   "word": "iguana."
+  },
+  {
+   "start": 6.88,
+   "end": 6.94,
+   "word": "I"
+  },
+  {
+   "start": 6.94,
+   "end": 7.08,
+   "word": "like"
+  },
+  {
+   "start": 7.08,
+   "end": 7.22,
+   "word": "to"
+  },
+  {
+   "start": 7.22,
+   "end": 7.38,
+   "word": "eat"
+  },
+  {
+   "start": 7.38,
+   "end": 7.74,
+   "word": "bananas"
+  },
+  {
+   "start": 7.74,
+   "end": 8.0,
+   "word": "with"
+  },
+  {
+   "start": 8.0,
+   "end": 8.5,
+   "word": "iguanas."
+  },
+  {
+   "start": 8.8,
+   "end": 8.9,
+   "word": "Did"
+  },
+  {
+   "start": 8.9,
+   "end": 9.04,
+   "word": "you"
+  },
+  {
+   "start": 9.04,
+   "end": 9.24,
+   "word": "know"
+  },
+  {
+   "start": 9.24,
+   "end": 9.54,
+   "word": "that"
+  },
+  {
+   "start": 9.54,
+   "end": 10.24,
+   "word": "iguanas"
+  },
+  {
+   "start": 10.24,
+   "end": 10.38,
+   "word": "eat"
+  },
+  {
+   "start": 10.38,
+   "end": 10.72,
+   "word": "bananas?"
+  },
+  {
+   "start": 11.02,
+   "end": 11.14,
+   "word": "Only"
+  },
+  {
+   "start": 11.14,
+   "end": 11.56,
+   "word": "iguana"
+  },
+  {
+   "start": 11.56,
+   "end": 11.94,
+   "word": "eating"
+  },
+  {
+   "start": 11.94,
+   "end": 12.42,
+   "word": "banana."
+  },
+  {
+   "start": 12.92,
+   "end": 13.2,
+   "word": "Banana,"
+  },
+  {
+   "start": 13.44,
+   "end": 13.44,
+   "word": "banana,"
+  },
+  {
+   "start": 13.48,
+   "end": 13.76,
+   "word": "banana,"
+  },
+  {
+   "start": 14.22,
+   "end": 14.4,
+   "word": "banana,"
+  },
+  {
+   "start": 14.4,
+   "end": 14.82,
+   "word": "banana,"
+  },
+  {
+   "start": 14.82,
+   "end": 15.52,
+   "word": "banana."
+  },
+  {
+   "start": 15.94,
+   "end": 16.16,
+   "word": "Yes,"
+  },
+  {
+   "start": 16.4,
+   "end": 16.48,
+   "word": "five"
+  },
+  {
+   "start": 16.48,
+   "end": 16.82,
+   "word": "ghosts,"
+  },
+  {
+   "start": 16.82,
+   "end": 17.12,
+   "word": "five"
+  },
+  {
+   "start": 17.12,
+   "end": 17.32,
+   "word": "ghosts."
+  },
+  {
+   "start": 17.64,
+   "end": 18.02,
+   "word": "Oh."
+  },
+  {
+   "start": 18.26,
+   "end": 18.6,
+   "word": "Oh"
+  },
+  {
+   "start": 18.6,
+   "end": 18.76,
+   "word": "my"
+  },
+  {
+   "start": 18.76,
+   "end": 19.02,
+   "word": "god."
+  },
+  {
+   "start": 19.54,
+   "end": 19.78,
+   "word": "Okay."
+  },
+  {
+   "start": 21.66,
+   "end": 21.84,
+   "word": "Five"
+  },
+  {
+   "start": 21.84,
+   "end": 22.12,
+   "word": "ghosts?"
+  },
+  {
+   "start": 22.3,
+   "end": 22.44,
+   "word": "Five"
+  },
+  {
+   "start": 22.44,
+   "end": 22.78,
+   "word": "ghosts"
+  },
+  {
+   "start": 22.78,
+   "end": 23.04,
+   "word": "peppers."
+  },
+  {
+   "start": 23.24,
+   "end": 23.34,
+   "word": "Can"
+  },
+  {
+   "start": 23.34,
+   "end": 23.46,
+   "word": "we"
+  },
+  {
+   "start": 23.46,
+   "end": 23.62,
+   "word": "see"
+  },
+  {
+   "start": 23.62,
+   "end": 23.82,
+   "word": "them?"
+  },
+  {
+   "start": 23.82,
+   "end": 24.3,
+   "word": "or"
+  },
+  {
+   "start": 24.3,
+   "end": 24.5,
+   "word": "is"
+  },
+  {
+   "start": 24.5,
+   "end": 24.68,
+   "word": "very"
+  },
+  {
+   "start": 24.68,
+   "end": 25.12,
+   "word": "invisible."
+  },
+  {
+   "start": 26.98,
+   "end": 27.52,
+   "word": "Just"
+  },
+  {
+   "start": 27.52,
+   "end": 27.68,
+   "word": "a"
+  },
+  {
+   "start": 27.68,
+   "end": 27.82,
+   "word": "little"
+  },
+  {
+   "start": 27.82,
+   "end": 28.66,
+   "word": "joke."
+  },
+  {
+   "start": 28.94,
+   "end": 29.82,
+   "word": "Eating"
+  },
+  {
+   "start": 29.82,
+   "end": 30.46,
+   "word": "magma."
+  },
+  {
+   "start": 30.7,
+   "end": 31.58,
+   "word": "Yeah,"
+  },
+  {
+   "start": 31.66,
+   "end": 31.72,
+   "word": "she"
+  },
+  {
+   "start": 31.72,
+   "end": 31.9,
+   "word": "said"
+  },
+  {
+   "start": 31.9,
+   "end": 32.24,
+   "word": "five"
+  },
+  {
+   "start": 32.24,
+   "end": 32.56,
+   "word": "ghost"
+  },
+  {
+   "start": 32.56,
+   "end": 32.92,
+   "word": "peppers."
+  },
+  {
+   "start": 32.92,
+   "end": 33.48,
+   "word": "Okay,"
+  },
+  {
+   "start": 33.7,
+   "end": 34.02,
+   "word": "maybe"
+  },
+  {
+   "start": 34.02,
+   "end": 34.28,
+   "word": "we'll"
+  },
+  {
+   "start": 34.28,
+   "end": 34.4,
+   "word": "be"
+  },
+  {
+   "start": 34.4,
+   "end": 34.62,
+   "word": "a"
+  },
+  {
+   "start": 34.62,
+   "end": 34.62,
+   "word": "bit"
+  },
+  {
+   "start": 34.62,
+   "end": 35.0,
+   "word": "less"
+  },
+  {
+   "start": 35.0,
+   "end": 36.26,
+   "word": "than"
+  },
+  {
+   "start": 36.26,
+   "end": 36.36,
+   "word": "a"
+  },
+  {
+   "start": 36.36,
+   "end": 36.6,
+   "word": "million"
+  },
+  {
+   "start": 36.6,
+   "end": 36.92,
+   "word": "Scoville."
+  },
+  {
+   "start": 37.34,
+   "end": 37.7,
+   "word": "I'm"
+  },
+  {
+   "start": 37.7,
+   "end": 37.8,
+   "word": "my"
+  },
+  {
+   "start": 37.8,
+   "end": 40.74,
+   "word": "best"
+  },
+  {
+   "start": 40.74,
+   "end": 43.12,
+   "word": "friend,"
+  },
+  {
+   "start": 43.22,
+   "end": 44.68,
+   "word": "who"
+  },
+  {
+   "start": 44.68,
+   "end": 44.88,
+   "word": "and"
+  },
+  {
+   "start": 44.88,
+   "end": 45.0,
+   "word": "I"
+  },
+  {
+   "start": 45.0,
+   "end": 45.12,
+   "word": "are"
+  },
+  {
+   "start": 45.12,
+   "end": 45.22,
+   "word": "going"
+  },
+  {
+   "start": 45.22,
+   "end": 45.34,
+   "word": "to"
+  },
+  {
+   "start": 45.34,
+   "end": 45.48,
+   "word": "get"
+  },
+  {
+   "start": 45.48,
+   "end": 45.66,
+   "word": "to"
+  },
+  {
+   "start": 45.66,
+   "end": 45.9,
+   "word": "know"
+  },
+  {
+   "start": 45.9,
+   "end": 46.08,
+   "word": "each"
+  },
+  {
+   "start": 46.08,
+   "end": 46.24,
+   "word": "other"
+  },
+  {
+   "start": 46.24,
+   "end": 46.5,
+   "word": "really"
+  },
+  {
+   "start": 46.5,
+   "end": 46.8,
+   "word": "well"
+  },
+  {
+   "start": 46.8,
+   "end": 46.92,
+   "word": "in"
+  },
+  {
+   "start": 46.92,
+   "end": 47.02,
+   "word": "the"
+  },
+  {
+   "start": 47.02,
+   "end": 47.34,
+   "word": "next"
+  },
+  {
+   "start": 47.34,
+   "end": 47.82,
+   "word": "month."
+  },
+  {
+   "start": 48.3,
+   "end": 48.78,
+   "word": "Bro"
+  },
+  {
+   "start": 48.78,
+   "end": 48.98,
+   "word": "looks"
+  },
+  {
+   "start": 48.98,
+   "end": 49.22,
+   "word": "like"
+  },
+  {
+   "start": 49.22,
+   "end": 49.42,
+   "word": "pepper"
+  },
+  {
+   "start": 49.42,
+   "end": 49.66,
+   "word": "the"
+  },
+  {
+   "start": 49.66,
+   "end": 50.02,
+   "word": "frog."
+  },
+  {
+   "start": 51.48,
+   "end": 51.96,
+   "word": "I"
+  },
+  {
+   "start": 51.96,
+   "end": 52.16,
+   "word": "promise"
+  },
+  {
+   "start": 52.16,
+   "end": 52.4,
+   "word": "I"
+  },
+  {
+   "start": 52.4,
+   "end": 52.5,
+   "word": "was"
+  },
+  {
+   "start": 52.5,
+   "end": 52.7,
+   "word": "good"
+  },
+  {
+   "start": 52.7,
+   "end": 53.96,
+   "word": "this"
+  },
+  {
+   "start": 53.96,
+   "end": 54.7,
+   "word": "year."
+  },
+  {
+   "start": 55.2,
+   "end": 55.54,
+   "word": "I"
+  },
+  {
+   "start": 55.54,
+   "end": 55.68,
+   "word": "am"
+  },
+  {
+   "start": 55.68,
+   "end": 55.72,
+   "word": "a"
+  },
+  {
+   "start": 55.72,
+   "end": 56.08,
+   "word": "Benji."
+  },
+  {
+   "start": 56.26,
+   "end": 56.42,
+   "word": "Don't"
+  },
+  {
+   "start": 56.42,
+   "end": 56.7,
+   "word": "threaten"
+  },
+  {
+   "start": 56.7,
+   "end": 56.94,
+   "word": "me"
+  },
+  {
+   "start": 56.94,
+   "end": 57.08,
+   "word": "with"
+  },
+  {
+   "start": 57.08,
+   "end": 57.2,
+   "word": "a"
+  },
+  {
+   "start": 57.2,
+   "end": 57.36,
+   "word": "good"
+  },
+  {
+   "start": 57.36,
+   "end": 58.0,
+   "word": "time."
+  },
+  {
+   "start": 58.4,
+   "end": 58.72,
+   "word": "Okay,"
+  },
+  {
+   "start": 58.72,
+   "end": 59.02,
+   "word": "thank"
+  },
+  {
+   "start": 59.02,
+   "end": 59.54,
+   "word": "you."
+  },
+  {
+   "start": 59.76,
+   "end": 60.08,
+   "word": "Oh"
+  },
+  {
+   "start": 60.08,
+   "end": 60.22,
+   "word": "that"
+  },
+  {
+   "start": 60.22,
+   "end": 60.48,
+   "word": "fresh"
+  },
+  {
+   "start": 60.48,
+   "end": 60.74,
+   "word": "breeze"
+  },
+  {
+   "start": 60.74,
+   "end": 60.94,
+   "word": "was"
+  },
+  {
+   "start": 60.94,
+   "end": 61.08,
+   "word": "the"
+  },
+  {
+   "start": 61.08,
+   "end": 61.24,
+   "word": "best"
+  },
+  {
+   "start": 61.24,
+   "end": 61.4,
+   "word": "thing"
+  },
+  {
+   "start": 61.4,
+   "end": 61.52,
+   "word": "of"
+  },
+  {
+   "start": 61.52,
+   "end": 61.64,
+   "word": "all"
+  },
+  {
+   "start": 61.64,
+   "end": 61.88,
+   "word": "time."
+  },
+  {
+   "start": 62.86,
+   "end": 63.18,
+   "word": "Every"
+  },
+  {
+   "start": 63.18,
+   "end": 63.5,
+   "word": "mic"
+  },
+  {
+   "start": 63.5,
+   "end": 64.14,
+   "word": "is"
+  },
+  {
+   "start": 64.14,
+   "end": 64.44,
+   "word": "dying"
+  },
+  {
+   "start": 65.1,
+   "end": 65.42,
+   "word": "Let"
+  },
+  {
+   "start": 65.42,
+   "end": 65.5,
+   "word": "me"
+  },
+  {
+   "start": 65.5,
+   "end": 65.6,
+   "word": "see"
+  },
+  {
+   "start": 65.6,
+   "end": 65.74,
+   "word": "the"
+  },
+  {
+   "start": 65.74,
+   "end": 65.9,
+   "word": "stream"
+  },
+  {
+   "start": 67.24,
+   "end": 67.56,
+   "word": "Yeah,"
+  },
+  {
+   "start": 67.66,
+   "end": 67.94,
+   "word": "can"
+  },
+  {
+   "start": 67.94,
+   "end": 68.04,
+   "word": "I"
+  },
+  {
+   "start": 68.04,
+   "end": 68.16,
+   "word": "see"
+  },
+  {
+   "start": 68.16,
+   "end": 70.04,
+   "word": "the"
+  },
+  {
+   "start": 70.04,
+   "end": 70.04,
+   "word": "stream?"
+  }
+ ]
+}
