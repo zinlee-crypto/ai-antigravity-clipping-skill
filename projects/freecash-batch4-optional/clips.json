@@ -1,0 +1,33 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "words_per_line": 3,
+  "uppercase": false,
+  "hook": true
+ },
+ "clips": [
+  {
+   "id": "05",
+   "start": 0.0,
+   "end": 18.9,
+   "hook": "Freecash Santa reports for bitrate duty",
+   "title": "King General Bitrate Manager Reporting",
+   "caption": "King General Bitrate Manager is reporting for duty on the Freecash Christmas Express! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream and cheer Benji on! #freecash #ChristmasExpress",
+   "reframe": "crop",
+   "focus_x": 0.4,
+   "tighten": false
+  },
+  {
+   "id": "06",
+   "start": 18.9,
+   "end": 30.8,
+   "hook": "Freecash Santa found the most bizarre lamps",
+   "title": "The Most Bizarre Lamp Setup Ever",
+   "caption": "Santa just showed up in a random restaurant with the most bizarre lamp setup on the Freecash Christmas Express! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream for more Santa moments! #freecash #ChristmasExpress",
+   "reframe": "crop",
+   "focus_x": 0.65,
+   "tighten": false
+  }
+ ]
+}
