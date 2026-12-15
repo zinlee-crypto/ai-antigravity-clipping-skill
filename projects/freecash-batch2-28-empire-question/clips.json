@@ -1,0 +1,22 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "hook": true,
+  "uppercase": true,
+  "words_per_line": 3
+ },
+ "clips": [
+  {
+   "id": "28",
+   "start": 0.0,
+   "end": 8.6,
+   "hook": "Whose empire is it?!",
+   "title": "Santa Had One Question About the Empire State Building",
+   "caption": "Benji saw the Empire State Building and immediately asked whose empire it was. Follow the Freecash Christmas Express livestream through 24 cities in 24 days, support Santa, and you could be the next Freecash user he visits. $100,000 prize pool, and every donation for Panama earthquake relief is doubled by Freecash. #Freecash #24CitiesIn24Days #Charity",
+   "reframe": "crop",
+   "focus_x": 0.62,
+   "tighten": true
+  }
+ ]
+}
