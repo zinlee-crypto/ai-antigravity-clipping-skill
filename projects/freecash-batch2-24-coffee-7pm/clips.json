@@ -1,0 +1,22 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "hook": true,
+  "uppercase": true,
+  "words_per_line": 3
+ },
+ "clips": [
+  {
+   "id": "24",
+   "start": 0.0,
+   "end": 18.8,
+   "hook": "Coffee at 7 p.m.?!",
+   "title": "Santa Got Called Out for His Coffee",
+   "caption": "Benji got called out for drinking coffee at 7 p.m. \u2014 it was 5:30. Follow the Freecash Christmas Express livestream through 24 cities in 24 days, support Santa, and you could be the next Freecash user he visits. $100,000 prize pool, and every donation for Panama earthquake relief is doubled by Freecash. #Freecash #24CitiesIn24Days #Charity",
+   "reframe": "crop",
+   "focus_x": 0.6,
+   "tighten": true
+  }
+ ]
+}
