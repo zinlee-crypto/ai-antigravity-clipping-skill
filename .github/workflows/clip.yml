@@ -35,8 +35,7 @@ jobs:
           P="projects/${{ inputs.project }}"
           TRANSCRIPT=""
           if [ -f "$P/work/transcript.json" ]; then TRANSCRIPT="--transcript $P/work/transcript.json"; fi
-          python3 scripts/make_clips.py "$P/clips.json" $TRANSCRIPT --out "$P/out/" --preview
-          python3 scripts/make_clips.py "$P/clips.json" $TRANSCRIPT --out "$P/out/"
+          python3 scripts/make_clips_v2.py "$P/clips.json" $TRANSCRIPT --out "$P/out/"
 
       - name: Upload clips
         uses: actions/upload-artifact@v4
