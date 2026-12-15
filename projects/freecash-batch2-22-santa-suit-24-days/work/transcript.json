@@ -1,0 +1,304 @@
+{
+ "words": [
+  {
+   "word": "Guys",
+   "start": 0.0,
+   "end": 0.06
+  },
+  {
+   "word": "the",
+   "start": 0.06,
+   "end": 0.32
+  },
+  {
+   "word": "coffee",
+   "start": 0.32,
+   "end": 0.48
+  },
+  {
+   "word": "is",
+   "start": 0.48,
+   "end": 0.74
+  },
+  {
+   "word": "really",
+   "start": 0.74,
+   "end": 1.06
+  },
+  {
+   "word": "the",
+   "start": 1.06,
+   "end": 1.24
+  },
+  {
+   "word": "best.",
+   "start": 1.24,
+   "end": 1.46
+  },
+  {
+   "word": "I",
+   "start": 1.78,
+   "end": 1.82
+  },
+  {
+   "word": "didn't",
+   "start": 1.82,
+   "end": 2.02
+  },
+  {
+   "word": "have",
+   "start": 2.02,
+   "end": 2.16
+  },
+  {
+   "word": "a",
+   "start": 2.16,
+   "end": 2.26
+  },
+  {
+   "word": "coffee",
+   "start": 2.26,
+   "end": 2.48
+  },
+  {
+   "word": "today.",
+   "start": 2.48,
+   "end": 2.82
+  },
+  {
+   "word": "That",
+   "start": 3.18,
+   "end": 3.3
+  },
+  {
+   "word": "was",
+   "start": 3.3,
+   "end": 3.42
+  },
+  {
+   "word": "one",
+   "start": 3.42,
+   "end": 3.62
+  },
+  {
+   "word": "of",
+   "start": 3.62,
+   "end": 3.74
+  },
+  {
+   "word": "the",
+   "start": 3.74,
+   "end": 3.86
+  },
+  {
+   "word": "only",
+   "start": 3.86,
+   "end": 4.02
+  },
+  {
+   "word": "days",
+   "start": 4.02,
+   "end": 4.28
+  },
+  {
+   "word": "this",
+   "start": 4.28,
+   "end": 4.48
+  },
+  {
+   "word": "year",
+   "start": 4.48,
+   "end": 4.66
+  },
+  {
+   "word": "I",
+   "start": 4.66,
+   "end": 4.76
+  },
+  {
+   "word": "think",
+   "start": 4.76,
+   "end": 4.9
+  },
+  {
+   "word": "I",
+   "start": 4.9,
+   "end": 5.06
+  },
+  {
+   "word": "didn't",
+   "start": 5.06,
+   "end": 5.28
+  },
+  {
+   "word": "have",
+   "start": 5.28,
+   "end": 5.42
+  },
+  {
+   "word": "one.",
+   "start": 5.42,
+   "end": 5.98
+  },
+  {
+   "word": "Yep,",
+   "start": 7.28,
+   "end": 7.68
+  },
+  {
+   "word": "yep,",
+   "start": 7.84,
+   "end": 7.98
+  },
+  {
+   "word": "yep,",
+   "start": 8.0,
+   "end": 8.3
+  },
+  {
+   "word": "yep",
+   "start": 8.3,
+   "end": 9.04
+  },
+  {
+   "word": "Guys",
+   "start": 9.04,
+   "end": 9.42
+  },
+  {
+   "word": "we",
+   "start": 9.42,
+   "end": 10.22
+  },
+  {
+   "word": "need",
+   "start": 11.4,
+   "end": 11.52
+  },
+  {
+   "word": "to",
+   "start": 11.52,
+   "end": 11.6
+  },
+  {
+   "word": "put",
+   "start": 11.6,
+   "end": 11.76
+  },
+  {
+   "word": "some",
+   "start": 11.76,
+   "end": 11.92
+  },
+  {
+   "word": "W's",
+   "start": 11.92,
+   "end": 12.28
+  },
+  {
+   "word": "in",
+   "start": 12.28,
+   "end": 12.38
+  },
+  {
+   "word": "the",
+   "start": 12.38,
+   "end": 12.48
+  },
+  {
+   "word": "chat",
+   "start": 12.48,
+   "end": 12.64
+  },
+  {
+   "word": "for",
+   "start": 12.64,
+   "end": 12.82
+  },
+  {
+   "word": "this",
+   "start": 12.82,
+   "end": 12.96
+  },
+  {
+   "word": "man.",
+   "start": 12.96,
+   "end": 13.22
+  },
+  {
+   "word": "He's",
+   "start": 13.32,
+   "end": 13.62
+  },
+  {
+   "word": "wearing",
+   "start": 13.62,
+   "end": 13.8
+  },
+  {
+   "word": "the",
+   "start": 13.8,
+   "end": 13.96
+  },
+  {
+   "word": "Santa",
+   "start": 13.96,
+   "end": 14.18
+  },
+  {
+   "word": "outfit",
+   "start": 14.18,
+   "end": 14.46
+  },
+  {
+   "word": "now",
+   "start": 14.46,
+   "end": 14.7
+  },
+  {
+   "word": "for",
+   "start": 14.7,
+   "end": 14.86
+  },
+  {
+   "word": "24",
+   "start": 14.86,
+   "end": 15.14
+  },
+  {
+   "word": "days.",
+   "start": 15.14,
+   "end": 15.68
+  },
+  {
+   "word": "Am",
+   "start": 16.4,
+   "end": 16.8
+  },
+  {
+   "word": "I?",
+   "start": 16.8,
+   "end": 17.06
+  },
+  {
+   "word": "Yeah,",
+   "start": 17.48,
+   "end": 17.7
+  },
+  {
+   "word": "that's",
+   "start": 17.7,
+   "end": 18.5
+  },
+  {
+   "word": "gonna",
+   "start": 18.66,
+   "end": 18.76
+  },
+  {
+   "word": "stink",
+   "start": 18.76,
+   "end": 19.1
+  }
+ ]
+}
