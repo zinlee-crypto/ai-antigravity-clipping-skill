@@ -1,0 +1,44 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "words_per_line": 3,
+  "uppercase": false,
+  "hook": true
+ },
+ "clips": [
+  {
+   "id": "01",
+   "start": 0.0,
+   "end": 18.7,
+   "hook": "Freecash Santa asked for maximum spice",
+   "title": "Santa Asked for Maximum Spice",
+   "caption": "\"How big is it?\" Then Benji told them to make it as spicy as possible for the Freecash Christmas Express curry challenge! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream to see if Santa survives it! #freecash #ChristmasExpress #spicychallenge",
+   "reframe": "crop",
+   "focus_x": 0.65,
+   "tighten": false
+  },
+  {
+   "id": "02",
+   "start": 18.7,
+   "end": 38.6,
+   "hook": "Freecash Santa says funniest challenge ever",
+   "title": "The Funniest Challenge of All Time?",
+   "caption": "Benji says this will be the funniest challenge of all time on the Freecash Christmas Express, then immediately asks to turn the heat down! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream for the reveal! #freecash #ChristmasExpress",
+   "reframe": "crop",
+   "focus_x": 0.65,
+   "tighten": false
+  },
+  {
+   "id": "03",
+   "start": 38.6,
+   "end": 54.77,
+   "hook": "Freecash Santa is going to be less Santa",
+   "title": "Santa Is Going to Be Less Santa",
+   "caption": "It is so hot in there that Benji has to take layers off and warns Santa is going to be a little less Santa on the Freecash Christmas Express! 24 cities in 24 days, $100,000 total prize pool. Watch the livestream and cheer Benji on! #freecash #ChristmasExpress",
+   "reframe": "crop",
+   "focus_x": 0.65,
+   "tighten": false
+  }
+ ]
+}
