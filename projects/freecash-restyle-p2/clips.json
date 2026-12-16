@@ -26,8 +26,8 @@
    "hook": "Santa just made a huge announcement",
    "title": "Santa's Historic Freecash Announcement 🎅",
    "caption": "Benji kicks off one of the craziest events in history on the Freecash Christmas Express! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
-   "reframe": "fit",
-   "focus_x": 0.5,
+   "reframe": "crop",
+   "focus_x": 0.58,
    "tighten": false
   },
   {
