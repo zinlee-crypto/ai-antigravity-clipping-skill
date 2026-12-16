@@ -1,0 +1,17 @@
+{
+ "video": "source.mp4",
+ "style": {"accent": "#FFD43B", "hook": true, "uppercase": true, "words_per_line": 3, "freecash_v2": true},
+ "clips": [
+  {
+   "id": "34",
+   "start": 0.0,
+   "end": 16.6,
+   "hook": "Press 1, 2, 3 or 4?!",
+   "title": "🎅 Santa Asked Chat to Press a Number",
+   "caption": "Benji told chat to press 1 if he has ADHD, 2 if they love him, 3 if they love him more, and 4 if they love him. Watch the Freecash Christmas Express livestream through 24 cities in 24 days, support Santa, and you could be the next Freecash user he visits. $100,000 prize pool, and every donation for Panama earthquake relief is doubled by Freecash. #freecash #christmasexpress #santa #benji #Charity",
+   "reframe": "crop",
+   "focus_x": 0.30,
+   "tighten": true
+  }
+ ]
+}
