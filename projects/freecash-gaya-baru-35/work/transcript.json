@@ -1,0 +1,254 @@
+{
+ "words": [
+  {
+   "word": "What",
+   "start": 0.21,
+   "end": 0.39
+  },
+  {
+   "word": "did",
+   "start": 0.39,
+   "end": 0.53
+  },
+  {
+   "word": "Santa",
+   "start": 0.53,
+   "end": 0.71
+  },
+  {
+   "word": "get?",
+   "start": 0.71,
+   "end": 0.97
+  },
+  {
+   "word": "Cafe",
+   "start": 1.89,
+   "end": 2.03
+  },
+  {
+   "word": "latte.",
+   "start": 2.03,
+   "end": 2.41
+  },
+  {
+   "word": "Cafe",
+   "start": 2.89,
+   "end": 3.15
+  },
+  {
+   "word": "latte?",
+   "start": 3.15,
+   "end": 3.47
+  },
+  {
+   "word": "Yeah.",
+   "start": 3.55,
+   "end": 3.69
+  },
+  {
+   "word": "Oh,",
+   "start": 3.99,
+   "end": 4.17
+  },
+  {
+   "word": "I'll",
+   "start": 4.23,
+   "end": 4.35
+  },
+  {
+   "word": "also",
+   "start": 4.35,
+   "end": 4.47
+  },
+  {
+   "word": "need",
+   "start": 4.47,
+   "end": 4.63
+  },
+  {
+   "word": "one.",
+   "start": 4.63,
+   "end": 4.81
+  },
+  {
+   "word": "Give",
+   "start": 4.97,
+   "end": 5.07
+  },
+  {
+   "word": "me",
+   "start": 5.07,
+   "end": 5.17
+  },
+  {
+   "word": "a",
+   "start": 5.17,
+   "end": 5.35
+  },
+  {
+   "word": "cafe",
+   "start": 5.35,
+   "end": 5.53
+  },
+  {
+   "word": "latte.",
+   "start": 5.53,
+   "end": 5.93
+  },
+  {
+   "word": "You",
+   "start": 6.95,
+   "end": 7.39
+  },
+  {
+   "word": "want",
+   "start": 7.39,
+   "end": 7.53
+  },
+  {
+   "word": "another",
+   "start": 7.53,
+   "end": 7.77
+  },
+  {
+   "word": "one,",
+   "start": 7.77,
+   "end": 7.99
+  },
+  {
+   "word": "maybe.",
+   "start": 7.99,
+   "end": 8.31
+  },
+  {
+   "word": "You",
+   "start": 8.97,
+   "end": 9.21
+  },
+  {
+   "word": "want",
+   "start": 9.21,
+   "end": 9.33
+  },
+  {
+   "word": "one?",
+   "start": 9.33,
+   "end": 9.51
+  },
+  {
+   "word": "Yeah,",
+   "start": 10.47,
+   "end": 10.63
+  },
+  {
+   "word": "but",
+   "start": 10.75,
+   "end": 10.83
+  },
+  {
+   "word": "Iced.",
+   "start": 10.83,
+   "end": 11.27
+  },
+  {
+   "word": "Another",
+   "start": 13.49,
+   "end": 13.93
+  },
+  {
+   "word": "one.",
+   "start": 13.93,
+   "end": 14.19
+  },
+  {
+   "word": "Iced.",
+   "start": 14.39,
+   "end": 14.67
+  },
+  {
+   "word": "Another",
+   "start": 15.43,
+   "end": 15.87
+  },
+  {
+   "word": "Iced",
+   "start": 15.87,
+   "end": 16.29
+  },
+  {
+   "word": "cafe",
+   "start": 16.29,
+   "end": 16.49
+  },
+  {
+   "word": "latte.",
+   "start": 16.49,
+   "end": 16.89
+  },
+  {
+   "word": "I",
+   "start": 17.33,
+   "end": 17.69
+  },
+  {
+   "word": "want",
+   "start": 17.69,
+   "end": 17.95
+  },
+  {
+   "word": "hot.",
+   "start": 17.95,
+   "end": 18.17
+  },
+  {
+   "word": "I",
+   "start": 18.49,
+   "end": 18.73
+  },
+  {
+   "word": "want",
+   "start": 18.73,
+   "end": 18.91
+  },
+  {
+   "word": "hot,",
+   "start": 18.91,
+   "end": 19.13
+  },
+  {
+   "word": "but",
+   "start": 19.29,
+   "end": 19.39
+  },
+  {
+   "word": "an",
+   "start": 19.39,
+   "end": 19.81
+  },
+  {
+   "word": "iced",
+   "start": 19.81,
+   "end": 20.11
+  },
+  {
+   "word": "one.",
+   "start": 20.11,
+   "end": 20.37
+  },
+  {
+   "word": "Oh,",
+   "start": 20.73,
+   "end": 20.9
+  },
+  {
+   "word": "hot?",
+   "start": 20.97,
+   "end": 21.1
+  },
+  {
+   "word": "Yeah.",
+   "start": 21.11,
+   "end": 21.37
+  }
+ ]
+}
