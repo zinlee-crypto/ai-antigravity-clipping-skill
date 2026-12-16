@@ -1,0 +1,23 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "accent": "#FFD43B",
+  "hook": true,
+  "uppercase": true,
+  "words_per_line": 3,
+  "freecash_v2": true
+ },
+ "clips": [
+  {
+   "id": "35",
+   "start": 0.0,
+   "end": 21.6,
+   "hook": "Hot or iced latte?!",
+   "title": "🎅 Hot or Iced? The Latte Order Got Confusing",
+   "caption": "Benji got a cafe latte, then the crew could not decide between hot and iced. Watch the Freecash Christmas Express livestream through 24 cities in 24 days, support Santa, and you could be the next Freecash user he visits. $100,000 prize pool, and every donation for Panama earthquake relief is doubled by Freecash. #freecash #christmasexpress #santa #benji #Charity",
+   "reframe": "crop",
+   "focus_x": 0.45,
+   "tighten": true
+  }
+ ]
+}
