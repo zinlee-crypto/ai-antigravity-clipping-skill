@@ -15,7 +15,7 @@
    "hook": "This livestream never really stops",
    "title": "Live for More Than 500 Hours 🎅",
    "caption": "Benji and Max will be live for more than 500 hours, so tune in whenever you are bored! Watch the Freecash Christmas Express livestream and cheer Benji on! 24 cities in 24 days with a $100,000 prize pool. #freecash #christmasexpress #santa #benji",
-   "reframe": "fit",
+   "reframe": "crop",
    "focus_x": 0.5,
    "tighten": false
   },
