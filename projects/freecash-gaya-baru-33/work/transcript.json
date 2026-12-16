@@ -1,0 +1,199 @@
+{
+ "words": [
+  {
+   "word": "I",
+   "start": 0.15,
+   "end": 0.49
+  },
+  {
+   "word": "set",
+   "start": 0.49,
+   "end": 0.79
+  },
+  {
+   "word": "up",
+   "start": 0.79,
+   "end": 1.01
+  },
+  {
+   "word": "the",
+   "start": 1.01,
+   "end": 1.35
+  },
+  {
+   "word": "stream",
+   "start": 1.35,
+   "end": 1.71
+  },
+  {
+   "word": "until",
+   "start": 1.71,
+   "end": 2.05
+  },
+  {
+   "word": "3",
+   "start": 2.05,
+   "end": 2.39
+  },
+  {
+   "word": "a.m.",
+   "start": 2.39,
+   "end": 2.77
+  },
+  {
+   "word": "And",
+   "start": 3.61,
+   "end": 4.13
+  },
+  {
+   "word": "then",
+   "start": 4.13,
+   "end": 4.27
+  },
+  {
+   "word": "at",
+   "start": 4.27,
+   "end": 4.43
+  },
+  {
+   "word": "3",
+   "start": 4.43,
+   "end": 4.65
+  },
+  {
+   "word": "a.m.",
+   "start": 4.65,
+   "end": 4.87
+  },
+  {
+   "word": "I",
+   "start": 4.87,
+   "end": 5.01
+  },
+  {
+   "word": "go",
+   "start": 5.01,
+   "end": 5.15
+  },
+  {
+   "word": "to",
+   "start": 5.15,
+   "end": 5.27
+  },
+  {
+   "word": "bed,",
+   "start": 5.27,
+   "end": 5.45
+  },
+  {
+   "word": "and",
+   "start": 5.45,
+   "end": 6.63
+  },
+  {
+   "word": "I",
+   "start": 6.63,
+   "end": 6.77
+  },
+  {
+   "word": "proceed",
+   "start": 6.77,
+   "end": 7.11
+  },
+  {
+   "word": "to",
+   "start": 7.11,
+   "end": 7.45
+  },
+  {
+   "word": "literally",
+   "start": 7.45,
+   "end": 8.35
+  },
+  {
+   "word": "freeze",
+   "start": 8.35,
+   "end": 9.27
+  },
+  {
+   "word": "Like",
+   "start": 10.57,
+   "end": 11.21
+  },
+  {
+   "word": "I",
+   "start": 11.21,
+   "end": 11.51
+  },
+  {
+   "word": "actually",
+   "start": 11.51,
+   "end": 11.79
+  },
+  {
+   "word": "freeze",
+   "start": 11.79,
+   "end": 12.15
+  },
+  {
+   "word": "until",
+   "start": 12.15,
+   "end": 12.51
+  },
+  {
+   "word": "7",
+   "start": 12.51,
+   "end": 13.21
+  },
+  {
+   "word": "or",
+   "start": 13.21,
+   "end": 13.45
+  },
+  {
+   "word": "8",
+   "start": 13.45,
+   "end": 13.65
+  },
+  {
+   "word": "a.m.",
+   "start": 13.65,
+   "end": 13.97
+  },
+  {
+   "word": "Yeah,",
+   "start": 14.05,
+   "end": 14.41
+  },
+  {
+   "word": "I",
+   "start": 14.41,
+   "end": 15.53
+  },
+  {
+   "word": "get",
+   "start": 15.53,
+   "end": 15.67
+  },
+  {
+   "word": "out",
+   "start": 15.67,
+   "end": 15.81
+  },
+  {
+   "word": "of",
+   "start": 15.81,
+   "end": 15.93
+  },
+  {
+   "word": "that",
+   "start": 15.93,
+   "end": 16.07
+  },
+  {
+   "word": "bed",
+   "start": 16.07,
+   "end": 16.31
+  }
+ ]
+}
