@@ -1,0 +1,19 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "handle": "@mozardclips",
+  "logo": "logo.png",
+  "logo_width_frac": 0.35
+ },
+ "clips": [
+  {
+   "id": "1000",
+   "start": 2.0,
+   "end": 19.4,
+   "hook": "That is not her ward",
+   "title": "Wait... That's Not Her Ward?! \ud83d\ude02",
+   "caption": "The casters lost it when the ward was not hers at The Herald Championship! #dota2 #heraldchampionship #ward",
+   "note": "Source 2_4.mp4 3.4-20.8s (segment source.mp4 = 1.4-22.8s). Ward mix-up, casters laughing throughout."
+  }
+ ]
+}
