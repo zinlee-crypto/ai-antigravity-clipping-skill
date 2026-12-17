@@ -270,17 +270,26 @@ def video_filter(clip, sw, sh, ass_path, hook_png, pill_png):
     return vf
 
 def audio_filter(dur):
-    """Dialogue (input 0) loudnorm'd; phonk (input 1) ducked under it."""
+    """Dialogue (input 0) loudnorm'd; phonk (input 1) ducked under it.
+
+    Both sidechaincompress inputs are forced to an explicit format
+    (48 kHz, fltp, stereo layout) first: the phonk WAV is mono and
+    loudnorm upsamples dialogue to 192 kHz, so without this the
+    sidechain input has no channel layout and format negotiation
+    fails ("No channel layout for input 1", Actions run #1).
+    """
+    fmt = ("aresample=48000:out_channel_layout=stereo,"
+           "aformat=sample_fmts=fltp:channel_layouts=stereo")
     return (
         "[0:a]highpass=f=80,loudnorm=I=-15:TP=-1.5:LRA=11,"
-        "asplit=2[dlg][side];"
+        f"{fmt},asplit=2[dlg][side];"
         # quieter opening (first 2s at 35%), then full bed level
         "[1:a]volume='if(lt(t,2),0.16,0.46)':eval=frame,"
-        "lowpass=f=9000[mus];"
+        f"lowpass=f=9000,{fmt}[mus];"
         "[mus][side]sidechaincompress=threshold=0.015:ratio=14:"
         "attack=4:release=280:makeup=1[ducked];"
         "[dlg][ducked]amix=inputs=2:duration=first:dropout_transition=0,"
-        "loudnorm=I=-14:TP=-1:LRA=11,"
+        "loudnorm=I=-14:TP=-1:LRA=11,aresample=48000,"
         f"afade=t=in:st=0:d=0.01,afade=t=out:st={max(dur - 0.05, 0):.2f}:d=0.05[aout]"
     )
 
