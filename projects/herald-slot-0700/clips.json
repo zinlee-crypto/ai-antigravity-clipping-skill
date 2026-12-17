@@ -1,0 +1,19 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "handle": "@mozardclips",
+  "logo": "logo.png",
+  "logo_width_frac": 0.35
+ },
+ "clips": [
+  {
+   "id": "0700",
+   "start": 2.0,
+   "end": 17.0,
+   "hook": "A triple stun lands",
+   "title": "A Triple Stun Into an Ultra Kill?! \ud83d\ude31",
+   "caption": "One triple stun turned into an ultra kill at The Herald Championship! #dota2 #heraldchampionship #triplestun",
+   "note": "Source 1_2.mp4 18.0-33.0s (segment source.mp4 = 16.0-35.0s). Triple stun -> triple kill -> ultra kill, almost rampage."
+  }
+ ]
+}
