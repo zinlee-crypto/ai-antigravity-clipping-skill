@@ -1,0 +1,20 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "01",
+   "start": 1.5,
+   "end": 18.4,
+   "focus_x": 0.85,
+   "focus_y": 0.4,
+   "hook": "Why is nobody reacting",
+   "title": "Nobody in NYC Is Shocked to See Santa \ud83c\udf85",
+   "caption": "Benji cannot believe nobody is shocked to see the real Santa on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "JOYBOY v3 Jumat slot re-render unposted batch5 clip01; segment source = p2-batch5a 0-19.4s"
+  }
+ ]
+}
