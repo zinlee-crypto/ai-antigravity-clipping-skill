@@ -1,0 +1,20 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "05",
+   "start": 2.0,
+   "end": 19.96,
+   "focus_x": 0.7,
+   "focus_y": 0.4,
+   "hook": "Santa says not food",
+   "title": "Santa Says This Curry Is Not Food \ud83c\udf85",
+   "caption": "One bite and Benji says this curry is not food on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "JOYBOY v3 Jumat slot re-render unposted batch5 clip05; segment source = p2-batch5a 94.2-115.16s"
+  }
+ ]
+}
