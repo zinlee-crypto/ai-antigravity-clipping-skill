@@ -25,9 +25,9 @@ come from the supplied word-timed transcript.
 import argparse, json, math, os, random, struct, subprocess, sys, wave
 
 W, H = 1080, 1920
-FG_Y, FG_H = 320, 1280            # foreground window on the canvas
+FG_Y, FG_H = 0, 1512              # sample: video 0..1512, black below
 OVERLAY_FRAC = 0.20               # source bottom strip to exclude
-ZOOM_START, ZOOM_SECS = 1.16, 5.0
+ZOOM_START, ZOOM_SECS = 1.30, 5.0
 NEON_YELLOW = "&H0000F5FF"        # ASS BGR: FF F5 00
 EMPHASIS = {"creepy", "armpits", "following", "running", "standing",
             "santa", "freecash", "never", "stop", "froze", "burning"}
@@ -62,7 +62,7 @@ PlayResY: {H}
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Word,DejaVu Sans,118,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,11,0,5,40,40,0,1
+Style: Word,DejaVu Sans,132,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,8,0,5,40,40,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -81,8 +81,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         # hold the word until the next one, but hide during long pauses
         end = min(nxt, w["end"] - clip["start"] + 0.45)
         end = max(end, start + 0.12)
-        colour = NEON_YELLOW if txt.lower() in EMPHASIS else "&H00FFFFFF"
-        pop = (r"{\an5\pos(540,1010)\fscx55\fscy55"
+        # sample: mostly white, emphasis yellow, occasional green/red
+        if txt.lower() in EMPHASIS:
+            colour = NEON_YELLOW
+        elif i % 11 == 10:
+            colour = "&H000000FF"      # red (ASS BGR)
+        elif i % 7 == 6:
+            colour = "&H0000FF00"      # green
+        else:
+            colour = "&H00FFFFFF"
+        pop = (r"{\an5\pos(540,1080)\fscx55\fscy55"
                r"\t(0,110,\fscx118\fscy118)\t(110,230,\fscx100\fscy100)"
                r"\c" + colour + r"}")
         events.append(
@@ -115,13 +123,14 @@ def build_hook_bar(path, hook):
 
 def build_pill(path, campaign="Freecash Christmas Express",
                handle="@mozardclips"):
-    """Small dark rounded pill: drawn tree + campaign + handle."""
+    """Sample pill: tree + campaign only, top-centre, persistent.
+    Handle lives in the bottom black bar (build_bottom), not here."""
     from PIL import Image, ImageDraw
-    font = _font(40)
-    text = f"{campaign}  |  {handle}"
+    font = _font(36)
+    text = campaign
     tmp = Image.new("RGBA", (10, 10), (0, 0, 0, 0))
     tw = ImageDraw.Draw(tmp).textlength(text, font=font)
-    w, h = int(tw) + 130, 80
+    w, h = int(tw) + 120, 76
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rounded_rectangle([0, 0, w - 1, h - 1], radius=h // 2,
@@ -133,6 +142,21 @@ def build_pill(path, campaign="Freecash Christmas Express",
     d.rectangle([cx - 3, 60, cx + 3, 70], fill=(146, 64, 14, 255))
     d.text((82, h / 2), text, font=font, fill=(255, 255, 255, 255),
            anchor="lm")
+    img.save(path)
+    return path
+
+def build_bottom(path, handle="@mozardclips"):
+    """Sample bottom: video fades to black at y~1512, handle centred
+    in the black bar (sample handle bbox y 1763-1800)."""
+    from PIL import Image, ImageDraw
+    img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    for y in range(1440, FG_H):
+        a = int(255 * (y - 1440) / (FG_H - 1440))
+        d.line([(0, y), (W, y)], fill=(0, 0, 0, a))
+    d.rectangle([0, FG_H, W, H], fill=(0, 0, 0, 255))
+    d.text((W / 2, 1780), handle, font=_font(44),
+           fill=(255, 255, 255, 255), anchor="mm")
     img.save(path)
     return path
 
@@ -233,7 +257,7 @@ def synth_phonk(path, dur, bpm=142):
             for x in buf))
     return path
 
-def video_filter(clip, sw, sh, ass_path, hook_png, pill_png):
+def video_filter(clip, sw, sh, ass_path, hook_png, pill_png, bottom_png):
     focus_x = float(clip.get("focus_x", 0.55))
     focus_y = float(clip.get("focus_y", 0.40))
     usable_h = int(sh * (1 - OVERLAY_FRAC))          # overlay cropped out
@@ -248,21 +272,22 @@ def video_filter(clip, sw, sh, ass_path, hook_png, pill_png):
     p = f"min(t/{ZOOM_SECS},1)"
     ease = f"({p}*{p}*(3-2*{p}))"
     z = f"({ZOOM_START}-{ZOOM_START - 1:.2f}*{ease})"
+    # sample layout: full-width video 0..1512 on a black canvas,
+    # fade to black + handle bar below; NO blurred background,
+    # NO top hook bar (hook stays metadata/title only).
     vf = (
-        f"[0:v]split=2[bg][fg];"
-        f"[bg]scale={W}:{H}:force_original_aspect_ratio=increase,"
-        f"crop={W}:{H},gblur=sigma=55,eq=brightness=-0.18:saturation=0.85[bg2];"
-        f"[fg]crop={crop_w}:{crop_h}:{x0}:{y0},"
+        f"color=black:s={W}x{H}:r=30[bg2];"
+        f"[0:v]crop={crop_w}:{crop_h}:{x0}:{y0},"
         f"scale=w='trunc({W}*{z}/2)*2':h='trunc({FG_H}*{z}/2)*2':eval=frame,"
         f"crop={W}:{FG_H}[fg2];"
-        f"[bg2][fg2]overlay=0:{FG_Y}[base]"
+        f"[bg2][fg2]overlay=0:{FG_Y}:shortest=1[base]"
     )
     def esc(p):
         return p.replace("\\", "\\\\").replace(":", "\\:").replace("'", "\\'")
-    vf += (f";movie='{esc(hook_png)}'[hookbar];"
-           f"[base][hookbar]overlay=0:0[b1];"
+    vf += (f";movie='{esc(bottom_png)}'[bottom];"
+           f"[base][bottom]overlay=0:0[b1];"
            f"movie='{esc(pill_png)}'[pill];"
-           f"[b1][pill]overlay=(W-w)/2:216[b2]")
+           f"[b1][pill]overlay=(W-w)/2:48[b2]")
     if ass_path:
         vf += f";[b2]ass='{esc(ass_path)}'[vout]"
     else:
@@ -337,9 +362,12 @@ def main():
             os.path.join(a.out, f".pill-{cid}.png"),
             style.get("campaign", "Freecash Christmas Express"),
             style.get("handle", "@mozardclips")))
+        bottom_png = os.path.abspath(build_bottom(
+            os.path.join(a.out, f".bottom-{cid}.png"),
+            style.get("handle", "@mozardclips")))
         phonk = os.path.abspath(synth_phonk(
             os.path.join(a.out, f".phonk-{cid}.wav"), dur + 0.5))
-        vf = video_filter(clip, sw, sh, ass_path, hook_png, pill_png)
+        vf = video_filter(clip, sw, sh, ass_path, hook_png, pill_png, bottom_png)
         af = audio_filter(dur)
         if a.dry_run:
             print(f"clip {cid} dur={dur:.1f}s warnings={warnings}")
