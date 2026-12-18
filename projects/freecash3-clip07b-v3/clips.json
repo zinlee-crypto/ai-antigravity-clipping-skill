@@ -1,0 +1,20 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "p07b",
+   "start": 0,
+   "end": 15.0,
+   "focus_x": 0.65,
+   "focus_y": 0.35,
+   "hook": "Santa vs three peppers",
+   "title": "Santa vs the Three-Pepper Certificate 🎅",
+   "caption": "Benji has to finish the three-pepper meal to earn his certificate on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "Campaign 3 clip07 replacement (bitrate too dark); batch4 clip06 pepper certificate moment, p1 source 74.05-89.05s, transcript checked: no per-person amount or winner name"
+  }
+ ]
+}
