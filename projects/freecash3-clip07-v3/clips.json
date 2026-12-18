@@ -1,0 +1,20 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "p07",
+   "start": 0,
+   "end": 16.4,
+   "focus_x": 0.4,
+   "focus_y": 0.4,
+   "hook": "King General Bitrate Manager",
+   "title": "King General Bitrate Manager Reporting 🎅",
+   "caption": "King General Bitrate Manager is reporting for duty on the Freecash Christmas Express, so watch the livestream and cheer Benji on! #freecash #christmasexpress #santa",
+   "note": "Campaign 3 stock; unposted moment p1-batch4 57.6-74.0s"
+  }
+ ]
+}
