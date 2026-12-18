@@ -1,20 +1,20 @@
 {
- "video": "source.mp4",
- "style": {
-  "campaign": "Freecash Christmas Express",
-  "handle": "@mozardclips"
- },
- "clips": [
-  {
-   "id": "03b",
-   "start": 2.0,
-   "end": 20.4,
-   "focus_x": 0.22,
-   "focus_y": 0.35,
-   "hook": "Max is peer pressuring Santa",
-   "title": "Max Is Peer Pressuring Santa Again \ud83c\udf85",
-   "caption": "Max keeps peer pressuring Benji into talking to random strangers on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
-   "note": "Campaign 3 replacement stock; unposted batch5 clip04 moment, p2 source 72.3-90.7s"
-  }
- ]
+  "video": "source.mp4",
+  "style": {
+    "campaign": "Freecash Christmas Express",
+    "handle": "@mozardclips"
+  },
+  "clips": [
+    {
+      "id": "03b",
+      "start": 2.0,
+      "end": 20.4,
+      "focus_x": 0.42,
+      "focus_y": 0.35,
+      "hook": "Max is peer pressuring Santa",
+      "title": "Max Is Peer Pressuring Santa Again \ud83c\udf85",
+      "caption": "Max keeps peer pressuring Benji into talking to random strangers on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+      "note": "Campaign 3 replacement stock; unposted batch5 clip04 moment, p2 source 72.3-90.7s"
+    }
+  ]
 }
