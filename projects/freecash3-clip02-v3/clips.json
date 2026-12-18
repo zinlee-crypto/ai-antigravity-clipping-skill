@@ -1,0 +1,20 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "02",
+   "start": 2.0,
+   "end": 17.4,
+   "focus_x": 0.58,
+   "focus_y": 0.4,
+   "hook": "Second only to moon landing",
+   "title": "Santa's Historic Freecash Announcement \ud83c\udf85",
+   "caption": "Benji calls the Freecash Christmas Express second only to the moon landing, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "Campaign 3 stock; unposted batch5 clip02 moment, p2 source 27.4-42.8s"
+  }
+ ]
+}
