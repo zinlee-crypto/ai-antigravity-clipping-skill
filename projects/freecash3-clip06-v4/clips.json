@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "p06",
+   "start": 0,
+   "end": 18.1,
+   "focus_x": 0.55,
+   "focus_y": 0.4,
+   "hook": "Santa froze all night",
+   "title": "Santa Froze All Night on Day One 🎅",
+   "caption": "Benji set up the stream until 3 a.m. and froze until morning on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "Campaign 3 stock; unposted moment p3-batch5b 39.2-57.3s | v4 blueprint Jokowi re-render 2026-12-19",
+   "hook_lines": [
+    "SET UP TILL 3 A.M.",
+    "THEN HE FROZE",
+    "UNTIL MORNING!"
+   ],
+   "punch_t": 14.5
+  }
+ ]
+}
