@@ -309,7 +309,7 @@ def main_filter(clip, sw, sh, ass_path, hook_png, pill_png, bottom_png, dur):
     vf = (
         f"[0:v]fps=30,crop={crop_w}:{crop_h}:{x0}:{y0},"
         f"scale=w='trunc({W}*{z}/2)*2':h='trunc({FG_H}*{z}/2)*2':eval=frame,"
-        f"crop={W}:{FG_H},pad={W}:{H}:0:0:black,format=yuv420p[base];"
+        f"crop={W}:{FG_H},pad={W}:{H}:0:0:black,setsar=1,format=yuv420p[base];"
         f"movie='{_esc(bottom_png)}'[bottom];"
         f"[base][bottom]overlay=0:0[b1];"
         f"movie='{_esc(pill_png)}'[pill];"
@@ -332,7 +332,7 @@ def outro_filter(clip, sw, sh, pill_png, bottom_png):
         f"[0:v]setpts=2.0*(PTS-STARTPTS),fps=30,"
         f"crop={crop_w}:{crop_h}:{x0}:{y0},"
         f"scale={int(W*PUNCH_ZOOM)//2*2}:{int(FG_H*PUNCH_ZOOM)//2*2},"
-        f"crop={W}:{FG_H},pad={W}:{H}:0:0:black,format=yuv420p[base];"
+        f"crop={W}:{FG_H},pad={W}:{H}:0:0:black,setsar=1,format=yuv420p[base];"
         f"movie='{_esc(bottom_png)}'[bottom];"
         f"[base][bottom]overlay=0:0[b1];"
         f"movie='{_esc(pill_png)}'[pill];"
