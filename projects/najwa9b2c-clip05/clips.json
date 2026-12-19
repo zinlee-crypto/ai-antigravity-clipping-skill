@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "p05",
+   "start": 0,
+   "end": 17.6,
+   "focus_x": 0.5,
+   "focus_y": 0.4,
+   "hook": "Live for 500 hours straight",
+   "title": "Live for More Than 500 Hours 🎅",
+   "caption": "Benji and Max will be live for more than 500 hours on the Freecash Christmas Express, so watch the livestream and cheer them on! #freecash #christmasexpress #santa",
+   "note": "Campaign 3 stock; unposted moment p3-batch5b 0.0-17.6s | v4 blueprint Jokowi re-render 2026-12-19",
+   "hook_lines": [
+    "LIVE FOR 500+",
+    "HOURS STRAIGHT",
+    "FOR 24 DAYS!"
+   ],
+   "punch_t": 14.0
+  }
+ ]
+}
