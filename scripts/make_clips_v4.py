@@ -30,7 +30,7 @@ OVERLAY_FRAC = 0.20               # source bottom strip to exclude
 ZOOM_START, ZOOM_SECS = 1.15, 2.0
 PUNCH_ZOOM = 1.15
 HOOK_FADE_START, HOOK_FADE_DUR = 4.5, 1.0
-OUTRO_DUR, XFADE_DUR = 2.0, 0.4
+OUTRO_DUR = 2.0  # concat, no xfade: xfade in complex graph crashes old ffmpeg (ubuntu-22.04 malloc corruption)
 NEON_YELLOW = "&H0000F5FF"        # ASS BGR: FF F5 00
 EMPHASIS = {"creepy", "armpits", "following", "running", "standing",
             "santa", "freecash", "never", "stop", "froze", "burning"}
@@ -286,7 +286,7 @@ def video_filter(clip, sw, sh, ass_path, hook_png, pill_png, bottom_png, dur):
     """Inputs: 0=main source (full dur, audio), 1=replay segment source,
     2=phonk wav, 3=hook overlay PNG (looped)."""
     crop_w, crop_h, x0, y0 = _crop_geom(clip, sw, sh)
-    main_dur = dur - OUTRO_DUR + XFADE_DUR      # dur-1.6, total stays dur
+    main_dur = dur - OUTRO_DUR                  # main + outro = dur exactly
     punch_t = float(clip.get("punch_t", dur - 3.5))
     punch_t = min(max(punch_t, 2.0), max(main_dur - 0.5, 2.0))
     # zoom expr in t (main branch timestamps start at 0):
@@ -308,8 +308,10 @@ def video_filter(clip, sw, sh, ass_path, hook_png, pill_png, bottom_png, dur):
         f"crop={crop_w}:{crop_h}:{x0}:{y0},"
         f"scale={int(W*PUNCH_ZOOM)//2*2}:{int(FG_H*PUNCH_ZOOM)//2*2},"
         f"crop={W}:{FG_H},pad={W}:{H}:0:0:black,format=yuv420p[outro];"
-        f"[main][outro]xfade=transition=fade:duration={XFADE_DUR}:"
-        f"offset={main_dur-XFADE_DUR:.3f}[base];"
+        # concat filter instead of xfade (old-ffmpeg crash); dark fade-out
+        # at end of [b4] below covers outro exit. Hard cut into slow-mo
+        # replay reads as intentional replay beat.
+        f"[main][outro]concat=n=2:v=1:a=0[base];"
         f"movie='{esc(bottom_png)}'[bottom];"
         f"[base][bottom]overlay=0:0[b1];"
         f"movie='{esc(pill_png)}'[pill];"
