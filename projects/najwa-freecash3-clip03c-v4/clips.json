@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "03c",
+   "start": 5.2,
+   "end": 20.4,
+   "focus_x": 0.42,
+   "focus_y": 0.35,
+   "hook": "Max is peer pressuring Santa",
+   "title": "Max Is Peer Pressuring Santa Again 🎅",
+   "caption": "Max keeps peer pressuring Benji into talking to random strangers on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "Campaign 3 clip03 fix: start 5.2 avoids black opening frame, 15.2s; unposted batch5 clip04 moment | v4 blueprint Jokowi re-render 2026-12-19",
+   "hook_lines": [
+    "MAX KEEPS PEER",
+    "PRESSURING SANTA",
+    "IT'S YOUR JOB!"
+   ],
+   "punch_t": 11.0
+  }
+ ]
+}
