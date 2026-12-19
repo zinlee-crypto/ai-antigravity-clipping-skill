@@ -6,16 +6,21 @@ Usage:
   make_clips_v4.py clips.json --transcript work/transcript.json --out out/ --dry-run
 
 Layout (1080x1920):
-  - Top black HOOK bar (3-5 words, persistent), small campaign pill +
-    handle directly under it.
-  - Foreground: tight crop that excludes the source livestream overlay
-    strip (bottom ~20% of the source), zooming OUT over the first 5s
-    (scale eval=frame, smoothstep) around a clamped focus point.
-  - Background: the same video, blurred + darkened (replaces black bar).
-  - Captions: ONE word at a time, screen centre, spring-pop scale via ASS
-    \\t transforms, white / neon-yellow, thick black stroke.
-  - Audio: original dialogue loudnorm'd; synthesised licence-free phonk
-    bed underneath, quieter opening, deep sidechain ducking under speech.
+  - Hook 2-4 lines top (last line neon green) + tree sticker, hard-off
+    at 5.5s; campaign pill top-centre persistent; handle in black bar.
+  - Foreground crop excludes source overlay strip (bottom ~20%),
+    zoom-out 1.15->1.0 over 2s, punch-in to 1.15 at punch_t, pad black
+    below y=1512. Outro: 1s peak replay at 0.5x (2s), dark fade-out.
+  - Captions: ONE word at a time at chest height (y=1240), spring-pop
+    ASS, white thick stroke. No captions during outro replay.
+  - Audio: dialogue loudnorm; synthesised licence-free phonk at
+    CONSTANT level (no ducking/automation), fade-out last 1s,
+    mix loudnorm -14 LUFS TP -1.
+
+Multi-pass (A main / B outro / C audio / D concat+mux): single
+filtergraph crashed malloc on GitHub Actions ffmpeg (ubuntu 22.04+24.04).
+Hook hard-offs at 5.5s (overlay enable, no alpha fade); outro replay has
+no captions (visual only).
 
 Honest stack note: this is NOT Remotion/MediaPipe. There is no live face
 tracker (static clamped focus + zoom-out), no scene detection, and the
@@ -29,7 +34,7 @@ FG_Y, FG_H = 0, 1512              # sample: video 0..1512, black below
 OVERLAY_FRAC = 0.20               # source bottom strip to exclude
 ZOOM_START, ZOOM_SECS = 1.15, 2.0
 PUNCH_ZOOM = 1.15
-HOOK_FADE_START, HOOK_FADE_DUR = 4.5, 1.0
+HOOK_OFF_T = 5.5  # hook hard-off via overlay enable (no alpha fade)
 OUTRO_DUR = 2.0  # concat, no xfade: xfade in complex graph crashes old ffmpeg (ubuntu-22.04 malloc corruption)
 NEON_YELLOW = "&H0000F5FF"        # ASS BGR: FF F5 00
 EMPHASIS = {"creepy", "armpits", "following", "running", "standing",
@@ -282,62 +287,69 @@ def _crop_geom(clip, sw, sh):
     y0 = int(min(max(cy - crop_h / 2, 0), usable_h - crop_h))
     return crop_w, crop_h, x0, y0
 
-def video_filter(clip, sw, sh, ass_path, hook_png, pill_png, bottom_png, dur):
-    """Inputs: 0=main source (full dur, audio), 1=replay segment source,
-    2=phonk wav, 3=hook overlay PNG (looped)."""
-    crop_w, crop_h, x0, y0 = _crop_geom(clip, sw, sh)
-    main_dur = dur - OUTRO_DUR                  # main + outro = dur exactly
+def _esc(q):
+    return q.replace(chr(92), chr(92)*2).replace(":", chr(92)+":").replace(chr(39), chr(92)+chr(39))
+
+def _zoom_expr(clip, dur):
+    main_dur = dur - OUTRO_DUR
     punch_t = float(clip.get("punch_t", dur - 3.5))
     punch_t = min(max(punch_t, 2.0), max(main_dur - 0.5, 2.0))
-    # zoom expr in t (main branch timestamps start at 0):
-    # 1.15->1.0 smoothstep 0-2s; hold 1.0; ramp to 1.15 over 0.3s at punch_t
     p = f"min(t/{ZOOM_SECS},1)"
     ease = f"({p}*{p}*(3-2*{p}))"
     zout = f"({ZOOM_START}-{ZOOM_START-1:.2f}*{ease})"
     pp = f"min(max((t-{punch_t:.2f})/0.3,0),1)"
-    z = f"({zout}+{PUNCH_ZOOM-1:.2f}*{pp}*{pp}*(3-2*{pp}))"
-    def esc(q):
-        return q.replace(chr(92), chr(92)*2).replace(":", chr(92)+":").replace(chr(39), chr(92)+chr(39))
+    return f"({zout}+{PUNCH_ZOOM-1:.2f}*{pp}*{pp}*(3-2*{pp}))"
+
+def main_filter(clip, sw, sh, ass_path, hook_png, pill_png, bottom_png, dur):
+    """Pass A graph (small, v3-like): crop+eval-zoom, pad, movie overlays
+    bottom/pill/hook (hook hard-off at 5.5s via enable, no alpha fade),
+    ASS captions. Single input 0, no audio."""
+    crop_w, crop_h, x0, y0 = _crop_geom(clip, sw, sh)
+    z = _zoom_expr(clip, dur)
     vf = (
-        f"[0:v]trim=0:{main_dur:.3f},setpts=PTS-STARTPTS,fps=30,"
-        f"crop={crop_w}:{crop_h}:{x0}:{y0},"
+        f"[0:v]fps=30,crop={crop_w}:{crop_h}:{x0}:{y0},"
         f"scale=w='trunc({W}*{z}/2)*2':h='trunc({FG_H}*{z}/2)*2':eval=frame,"
-        f"crop={W}:{FG_H},pad={W}:{H}:0:0:black,format=yuv420p[main];"
-        # outro replay: 1s source at 0.5x = 2s, constant punch zoom
-        f"[1:v]setpts=2.0*(PTS-STARTPTS),fps=30,trim=0:{OUTRO_DUR},setpts=PTS-STARTPTS,"
-        f"crop={crop_w}:{crop_h}:{x0}:{y0},"
-        f"scale={int(W*PUNCH_ZOOM)//2*2}:{int(FG_H*PUNCH_ZOOM)//2*2},"
-        f"crop={W}:{FG_H},pad={W}:{H}:0:0:black,format=yuv420p[outro];"
-        # concat filter instead of xfade (old-ffmpeg crash); dark fade-out
-        # at end of [b4] below covers outro exit. Hard cut into slow-mo
-        # replay reads as intentional replay beat.
-        f"[main][outro]concat=n=2:v=1:a=0[base];"
-        f"movie='{esc(bottom_png)}'[bottom];"
+        f"crop={W}:{FG_H},pad={W}:{H}:0:0:black,format=yuv420p[base];"
+        f"movie='{_esc(bottom_png)}'[bottom];"
         f"[base][bottom]overlay=0:0[b1];"
-        f"movie='{esc(pill_png)}'[pill];"
+        f"movie='{_esc(pill_png)}'[pill];"
         f"[b1][pill]overlay=(W-w)/2:48[b2];"
-        f"[3:v]format=yuva420p,"
-        f"fade=t=out:st={HOOK_FADE_START}:d={HOOK_FADE_DUR}:alpha=1[hook];"
-        f"[b2][hook]overlay=0:0[b3]"
+        f"movie='{_esc(hook_png)}'[hook];"
+        f"[b2][hook]overlay=0:0:enable='lt(t,5.5)'[b3]"
     )
     if ass_path:
-        vf += f";[b3]ass='{esc(ass_path)}'[b4]"
+        vf += f";[b3]ass='{_esc(ass_path)}'[vout]"
     else:
-        vf += ";[b3]null[b4]"
-    vf += (f";[b4]fade=t=out:st={max(dur-0.6,0):.3f}:d=0.6[vout]")
+        vf += ";[b3]null[vout]"
+    return vf
+
+def outro_filter(clip, sw, sh, pill_png, bottom_png):
+    """Pass B graph: 1s source slowed 0.5x = 2s replay, constant punch
+    zoom, bottom+pill overlays, dark fade-out last 0.6s. No captions
+    (visual replay only). Single input 0, no audio."""
+    crop_w, crop_h, x0, y0 = _crop_geom(clip, sw, sh)
+    vf = (
+        f"[0:v]setpts=2.0*(PTS-STARTPTS),fps=30,"
+        f"crop={crop_w}:{crop_h}:{x0}:{y0},"
+        f"scale={int(W*PUNCH_ZOOM)//2*2}:{int(FG_H*PUNCH_ZOOM)//2*2},"
+        f"crop={W}:{FG_H},pad={W}:{H}:0:0:black,format=yuv420p[base];"
+        f"movie='{_esc(bottom_png)}'[bottom];"
+        f"[base][bottom]overlay=0:0[b1];"
+        f"movie='{_esc(pill_png)}'[pill];"
+        f"[b1][pill]overlay=(W-w)/2:48[b2];"
+        f"[b2]fade=t=out:st={OUTRO_DUR-0.6:.2f}:d=0.6[vout]"
+    )
     return vf
 
 def audio_filter(dur):
-    """Dialogue loudnorm; phonk CONSTANT level (no ducking, no volume
-    automation), fade-out last 1s; final mix loudnorm -14 LUFS TP -1.
-    Inputs: 0=dialogue source, 2=phonk wav."""
-    # aresample out_channel_layout removed in newer ffmpeg; aformat alone
-    # forces stereo conversion on both old (Actions) and new ffmpeg.
+    """Pass C: dialogue loudnorm; phonk CONSTANT level (no ducking, no
+    volume automation), fade-out last 1s; mix loudnorm -14 LUFS TP -1.
+    Inputs: 0=dialogue source, 1=phonk wav."""
     fmt = "aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo"
     return (
         "[0:a]highpass=f=80,loudnorm=I=-15:TP=-1.5:LRA=11,"
         f"{fmt}[dlg];"
-        "[2:a]volume=0.22,lowpass=f=9000,"
+        "[1:a]volume=0.22,lowpass=f=9000,"
         f"afade=t=out:st={max(dur-1.0,0):.3f}:d=1.0,{fmt}[mus];"
         "[dlg][mus]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,"
         "loudnorm=I=-14:TP=-1:LRA=11,aresample=48000[aout]"
@@ -413,25 +425,44 @@ def main():
             style.get("handle", "@mozardclips")))
         phonk = os.path.abspath(synth_phonk(
             os.path.join(a.out, f".phonk-{cid}.wav"), dur + 0.5))
-        vf = video_filter(clip, sw, sh, ass_path, hook_png, pill_png, bottom_png, dur)
+        main_dur = dur - OUTRO_DUR
+        vf_a = main_filter(clip, sw, sh, ass_path, hook_png, pill_png, bottom_png, dur)
+        vf_b = outro_filter(clip, sw, sh, pill_png, bottom_png)
         af = audio_filter(dur)
         if a.dry_run:
             print(f"clip {cid} dur={dur:.1f}s warnings={warnings}")
-            print("VF:", vf)
-            print("AF:", af)
+            print("PASS A VF:", vf_a)
+            print("PASS B VF:", vf_b)
+            print("PASS C AF:", af)
             continue
         out_file = os.path.join(a.out, f"clip-{cid}.mp4")
+        part_a = os.path.abspath(os.path.join(a.out, f".partA-{cid}.mp4"))
+        part_b = os.path.abspath(os.path.join(a.out, f".partB-{cid}.mp4"))
+        audio_wav = os.path.abspath(os.path.join(a.out, f".audio-{cid}.wav"))
+        concat_list = os.path.abspath(os.path.join(a.out, f".concat-{cid}.txt"))
+        venc = ["-c:v", "libx264", "-profile:v", "high", "-preset", "medium",
+                "-crf", "18", "-pix_fmt", "yuv420p", "-r", "30", "-an"]
+        # Pass A: main (dur-2), no audio
+        run(["ffmpeg", "-y", "-ss", str(clip["start"]), "-i", video,
+             "-filter_complex", vf_a, "-map", "[vout]", "-t", f"{main_dur:.3f}"]
+            + venc + [part_a])
+        # Pass B: outro replay 2s (1s source at 0.5x), no audio/captions
         replay_ss = max(float(clip["end"]) - 3.5, float(clip["start"]))
+        run(["ffmpeg", "-y", "-ss", str(replay_ss), "-t", "1.0", "-i", video,
+             "-filter_complex", vf_b, "-map", "[vout]", "-t", f"{OUTRO_DUR:.3f}"]
+            + venc + [part_b])
+        # Pass C: full-duration audio wav
         run(["ffmpeg", "-y", "-ss", str(clip["start"]), "-t", str(dur), "-i", video,
-             "-ss", str(replay_ss), "-t", "1.0", "-i", video,
-             "-i", phonk,
-             "-loop", "1", "-framerate", "30", "-t", str(dur), "-i", hook_png,
-             "-filter_complex", vf + ";" + af,
-             "-map", "[vout]", "-map", "[aout]", "-t", str(dur),
-             "-c:v", "libx264", "-profile:v", "high", "-preset", "medium",
-             "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(fps),
-             "-c:a", "aac", "-ar", "48000", "-movflags", "+faststart",
-             out_file])
+             "-t", str(dur), "-i", phonk,
+             "-filter_complex", af, "-map", "[aout]", "-t", str(dur),
+             "-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2", audio_wav])
+        # Pass D: concat demuxer (A/B identical encode params -> copy) + mux
+        with open(concat_list, "w", encoding="utf-8") as f:
+            f.write(f"file '{part_a}'\nfile '{part_b}'\n")
+        run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", concat_list,
+             "-i", audio_wav, "-map", "0:v", "-map", "1:a", "-t", str(dur),
+             "-c:v", "copy", "-c:a", "aac", "-ar", "48000",
+             "-movflags", "+faststart", out_file])
         # QA frames for visual check (0/1/3/5/10s + near end)
         for qt in [0, 0.5, 1, 2, 3, 5, max(dur - 0.3, 0)]:
             fp = os.path.join(a.out, f"qa-{cid}-{qt:g}s.jpg")
@@ -446,7 +477,8 @@ def main():
             "punch_t": clip.get("punch_t", round(dur - 3.5, 2)),
             "audio_qa": rms_per_second(out_file),
             "title": clip.get("title", ""), "caption": clip.get("caption", ""),
-            "warnings": warnings})
+            "warnings": warnings,
+            "notes": "multi-pass A/B/C/D; hook hard-off 5.5s; outro replay no captions"})
         print(f"rendered {cid}: {out_file} ({dur:.1f}s) warnings={warnings}")
 
     if previews:
