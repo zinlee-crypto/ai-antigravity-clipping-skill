@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "p04",
+   "start": 0,
+   "end": 19.5,
+   "focus_x": 0.65,
+   "focus_y": 0.4,
+   "hook": "Santa can feel it burning",
+   "title": "Santa's Stomach Is Already Burning 🎅",
+   "caption": "Benji can already feel it burning in his stomach on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "Campaign 3 stock; unposted moment p2-batch5a 45.5-65.0s | v4 blueprint Jokowi re-render 2026-12-19",
+   "hook_lines": [
+    "SANTA FEELS IT",
+    "BURNING IN",
+    "HIS STOMACH!"
+   ],
+   "punch_t": 15.5
+  }
+ ]
+}
