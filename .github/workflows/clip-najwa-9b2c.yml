@@ -1,0 +1,46 @@
+name: Clip Video Najwa 9b2c
+
+# Blueprint HUMAN-STYLE Jokowi renderer (scripts/make_clips_najwa_9b2c.py).
+# Upload file ini ke .github/workflows/clip-v4.yml di repo
+# zinlee-crypto/ai-antigravity-clipping-skill, plus script v4 ke scripts/.
+# Project layout: projects/<project>/source.mp4 + clips.json
+#                 + work/transcript.json (optional, for captions)
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project folder name under projects/"
+        required: true
+        type: string
+
+jobs:
+  clip:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg and Pillow
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install pillow
+
+      - name: Render v4
+        run: |
+          P="projects/${{ inputs.project }}"
+          TRANSCRIPT=""
+          if [ -f "$P/work/transcript.json" ]; then TRANSCRIPT="--transcript $P/work/transcript.json"; fi
+          python3 scripts/make_clips_najwa_9b2c.py "$P/clips.json" $TRANSCRIPT --out "$P/out/" --dry-run
+          python3 scripts/make_clips_najwa_9b2c.py "$P/clips.json" $TRANSCRIPT --out "$P/out/"
+
+      - name: Upload clips
+        uses: actions/upload-artifact@v4
+        with:
+          name: clips-hasil
+          path: projects/${{ inputs.project }}/out/
+          if-no-files-found: error
