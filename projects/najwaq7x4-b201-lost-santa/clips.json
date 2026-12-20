@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b201",
+   "start": 0,
+   "end": 20,
+   "focus_x": 0.5,
+   "focus_y": 0.35,
+   "hook": "STOP FOLLOWING ME",
+   "hook_lines": [
+    "STOP FOLLOWING ME",
+    "SANTA IS TOO FAST",
+    "MAX IS OUT OF BREATH"
+   ],
+   "punch_t": 18,
+   "title": "Max Lost Santa in Times Square \ud83c\udf85",
+   "caption": "Max is out of breath chasing Benji through Times Square on the Freecash Christmas Express, so watch the livestream and cheer them on! #freecash #christmasexpress #santa",
+   "note": "batch2 unaired 2026-12-01_2253UTC_ab2cfc3a.mp4 102-122s"
+  }
+ ]
+}
