@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b303",
+   "start": 0,
+   "end": 15.5,
+   "focus_x": 0.5,
+   "focus_y": 0.35,
+   "hook": "YOU YAWN",
+   "hook_lines": [
+    "YOU YAWN",
+    "WEIRD",
+    "SANTA WOULDN'T DO THAT"
+   ],
+   "punch_t": 13.0,
+   "title": "Max Says Santa Yawns Weird 🎅",
+   "caption": "Max teases Benji about how he yawns on the Freecash Christmas Express, so watch the livestream and cheer them on! #freecash #christmasexpress #santa",
+   "note": "batch3 unaired 2026-12-01_2303UTC_f09a2e0a.mp4 13.0-28.5s"
+  }
+ ]
+}
