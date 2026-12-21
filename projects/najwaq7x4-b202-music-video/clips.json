@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b202",
+   "start": 0,
+   "end": 20,
+   "focus_x": 0.62,
+   "focus_y": 0.35,
+   "hook": "SANTA WANTS TO FILM",
+   "hook_lines": [
+    "SANTA WANTS TO FILM",
+    "A MUSIC VIDEO",
+    "IN TIMES SQUARE"
+   ],
+   "punch_t": 6,
+   "title": "Santa Wants a Times Square Music Video \ud83c\udf85",
+   "caption": "Benji wants to film a music video running through Times Square on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "batch2 unaired 2026-12-01_2243UTC_15bc26e7.mp4 80-100s"
+  }
+ ]
+}
