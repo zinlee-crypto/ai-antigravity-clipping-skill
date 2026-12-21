@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b205",
+   "start": 0,
+   "end": 20,
+   "focus_x": 0.55,
+   "focus_y": 0.35,
+   "hook": "SANTA HAS A",
+   "hook_lines": [
+    "SANTA HAS A",
+    "WACK CAMERAMAN",
+    "SIX METERS AWAY"
+   ],
+   "punch_t": 15,
+   "title": "Santa Has a Wack Cameraman \ud83c\udf85",
+   "caption": "Benji calls out his wack cameraman from across the street on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "batch2 unaired 2026-12-02_0123UTC_07e14ead.mp4 489-509s"
+  }
+ ]
+}
