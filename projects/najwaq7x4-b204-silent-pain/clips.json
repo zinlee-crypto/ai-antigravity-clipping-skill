@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b204",
+   "start": 0,
+   "end": 19,
+   "focus_x": 0.45,
+   "focus_y": 0.35,
+   "hook": "A FAILED ATTEMPT",
+   "hook_lines": [
+    "A FAILED ATTEMPT",
+    "CERTIFICATE FOR SANTA",
+    "HE GOES SILENT IN PAIN"
+   ],
+   "punch_t": 16,
+   "title": "Santa Goes Silent When It Hurts \ud83c\udf85",
+   "caption": "Benji says he goes completely silent in pain on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "batch2 unaired 2026-12-02_0123UTC_07e14ead.mp4 164-183s"
+  }
+ ]
+}
