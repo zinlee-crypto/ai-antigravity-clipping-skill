@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b302",
+   "start": 0,
+   "end": 19.0,
+   "focus_x": 0.55,
+   "focus_y": 0.35,
+   "hook": "OH I SPILLED",
+   "hook_lines": [
+    "OH I SPILLED",
+    "THE COFFEE",
+    "EVERYWHERE"
+   ],
+   "punch_t": 11.6,
+   "title": "Santa Spilled Something in the Cafe 🎅",
+   "caption": "Benji spills his coffee everywhere in the cafe on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "batch3 unaired 2026-12-01_2203UTC_1086e475.mp4 497.0-516.0s"
+  }
+ ]
+}
