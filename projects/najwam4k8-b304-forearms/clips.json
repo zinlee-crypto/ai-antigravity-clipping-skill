@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b304",
+   "start": 0,
+   "end": 14.0,
+   "focus_x": 0.62,
+   "focus_y": 0.35,
+   "hook": "WHY IS NOBODY",
+   "hook_lines": [
+    "WHY IS NOBODY",
+    "TALKING ABOUT",
+    "MY FOREARMS"
+   ],
+   "punch_t": 11.0,
+   "title": "Santa Wants Chat to Notice Something 🎅",
+   "caption": "Benji wants the chat to notice his chimney-climbing forearms on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "batch3 unaired 2026-12-02_0023UTC_bd52ccdd.mp4 186.5-200.5s"
+  }
+ ]
+}
