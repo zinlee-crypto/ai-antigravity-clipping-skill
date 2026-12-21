@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b207",
+   "start": 0,
+   "end": 17,
+   "focus_x": 0.45,
+   "focus_y": 0.35,
+   "hook": "I AM DEAD",
+   "hook_lines": [
+    "I AM DEAD",
+    "EXTREMELY EXHAUSTED",
+    "ONLY THE FIRST DAY"
+   ],
+   "punch_t": 10,
+   "title": "Santa Is Dead on Day One \ud83c\udf85",
+   "caption": "Benji is extremely exhausted and it is only day one of the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "batch2 unaired 2026-12-01_2153UTC_6d372e14.mp4 400-417s"
+  }
+ ]
+}
