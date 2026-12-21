@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b306",
+   "start": 0,
+   "end": 14.0,
+   "focus_x": 0.5,
+   "focus_y": 0.35,
+   "hook": "THOSE CHICKEN STRIPS",
+   "hook_lines": [
+    "THOSE CHICKEN STRIPS",
+    "GAVE ME",
+    "STRAIGHT HEARTBURN"
+   ],
+   "punch_t": 4.6,
+   "title": "Santa Regrets Those Chicken Strips 🎅",
+   "caption": "Benji is still feeling those chicken strips on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "batch3 unaired 2026-12-01_2203UTC_1086e475.mp4 0.0-14.0s"
+  }
+ ]
+}
