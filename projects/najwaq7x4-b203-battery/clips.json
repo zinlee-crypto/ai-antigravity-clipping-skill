@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b203",
+   "start": 0,
+   "end": 20,
+   "focus_x": 0.5,
+   "focus_y": 0.35,
+   "hook": "IF THIS BATTERY DIES",
+   "hook_lines": [
+    "IF THIS BATTERY DIES",
+    "WE HAVE",
+    "NO STREAM"
+   ],
+   "punch_t": 15,
+   "title": "No Battery Means No Stream \ud83c\udf85",
+   "caption": "Benji warns that a dead battery means no stream on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "batch2 unaired 2026-12-02_0123UTC_07e14ead.mp4 348-368s"
+  }
+ ]
+}
