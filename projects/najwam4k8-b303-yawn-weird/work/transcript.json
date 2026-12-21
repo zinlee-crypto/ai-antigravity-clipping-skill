@@ -1,0 +1,94 @@
+{
+ "words": [
+  {
+   "start": 1.67,
+   "end": 1.95,
+   "word": "You"
+  },
+  {
+   "start": 1.95,
+   "end": 2.19,
+   "word": "yawn"
+  },
+  {
+   "start": 2.19,
+   "end": 2.55,
+   "word": "weird."
+  },
+  {
+   "start": 5.28,
+   "end": 5.48,
+   "word": "You"
+  },
+  {
+   "start": 5.48,
+   "end": 5.68,
+   "word": "yawn"
+  },
+  {
+   "start": 5.68,
+   "end": 6.04,
+   "word": "weird."
+  },
+  {
+   "start": 6.68,
+   "end": 6.68,
+   "word": "Huh?"
+  },
+  {
+   "start": 11.58,
+   "end": 11.58,
+   "word": "Santa"
+  },
+  {
+   "start": 11.58,
+   "end": 11.82,
+   "word": "wouldn't"
+  },
+  {
+   "start": 11.82,
+   "end": 11.98,
+   "word": "do"
+  },
+  {
+   "start": 11.98,
+   "end": 12.18,
+   "word": "that."
+  },
+  {
+   "start": 12.9,
+   "end": 13.14,
+   "word": "I"
+  },
+  {
+   "start": 13.14,
+   "end": 13.3,
+   "word": "am"
+  },
+  {
+   "start": 13.3,
+   "end": 13.62,
+   "word": "Santa,"
+  },
+  {
+   "start": 13.74,
+   "end": 13.86,
+   "word": "and"
+  },
+  {
+   "start": 13.86,
+   "end": 13.98,
+   "word": "I"
+  },
+  {
+   "start": 13.98,
+   "end": 14.12,
+   "word": "just"
+  },
+  {
+   "start": 14.12,
+   "end": 14.54,
+   "word": "didn't."
+  }
+ ]
+}
