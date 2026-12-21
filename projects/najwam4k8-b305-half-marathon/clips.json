@@ -1,0 +1,26 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "b305",
+   "start": 0,
+   "end": 18.0,
+   "focus_x": 0.62,
+   "focus_y": 0.35,
+   "hook": "I USED TO RUN",
+   "hook_lines": [
+    "I USED TO RUN",
+    "A HALF MARATHON",
+    "EVERY SATURDAY"
+   ],
+   "punch_t": 7.0,
+   "title": "Santa Used to Wake Up at 5 A.M. 🎅",
+   "caption": "Benji reveals his old Saturday morning routine on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "batch3 unaired 2026-12-02_0023UTC_bd52ccdd.mp4 465.0-483.0s"
+  }
+ ]
+}
