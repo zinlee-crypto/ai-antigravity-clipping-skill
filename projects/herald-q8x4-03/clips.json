@@ -1,0 +1,19 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "handle": "@mozardclips",
+  "logo": "logo.png",
+  "logo_width_frac": 0.35
+ },
+ "clips": [
+  {
+   "id": "03",
+   "start": 2.0,
+   "end": 18.7,
+   "hook": "Stuck in the tree line",
+   "title": "They're Both Stuck in the Trees! 😂",
+   "caption": "Both heroes got stuck in the tree line with the zombies at The Herald Championship! #dota2 #heraldchampionship #treeline",
+   "note": "Source 2_2.mp4 20.2-36.9s (segment source.mp4 = 18.2-38.9s). Batch 2026-12-23, duplicate audit: source never used before (aired: 1_2,2_4,2_1,2_3,3_1)."
+  }
+ ]
+}
