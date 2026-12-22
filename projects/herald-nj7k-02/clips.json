@@ -1,0 +1,19 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "handle": "@mozardclips",
+  "logo": "logo.png",
+  "logo_width_frac": 0.35
+ },
+ "clips": [
+  {
+   "id": "03",
+   "start": 2.0,
+   "end": 16.5,
+   "hook": "He pretended to be an illusion",
+   "title": "He Pretended to Be an Illusion?! 😱",
+   "caption": "Pretending to be his own illusion wiped them at The Herald Championship! #dota2 #heraldchampionship #naga",
+   "note": "Source 2_3.mp4 30.5-45.0s (segment source.mp4 = 28.5-46.5s). Prepared 2026-12-18 afternoon, not rendered/uploaded."
+  }
+ ]
+}
