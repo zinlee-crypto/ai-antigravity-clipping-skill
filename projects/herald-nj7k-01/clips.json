@@ -1,0 +1,19 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "handle": "@mozardclips",
+  "logo": "logo.png",
+  "logo_width_frac": 0.35
+ },
+ "clips": [
+  {
+   "id": "01",
+   "start": 2.0,
+   "end": 19.5,
+   "hook": "A four-man Blast Off",
+   "title": "A Four-Man Blast Off?! 😱",
+   "caption": "A four-man Blast Off turned the whole fight at The Herald Championship! #dota2 #heraldchampionship #blastoff",
+   "note": "Source 2_1.mp4 21.0-38.5s (segment source.mp4 = 19.0-40.0s). Prepared 2026-12-18 afternoon, not rendered/uploaded."
+  }
+ ]
+}
