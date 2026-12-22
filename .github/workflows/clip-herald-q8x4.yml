@@ -1,0 +1,45 @@
+name: Clip Herald Najwa q8x4
+
+# JOYBOY v3 render on a GitHub runner (ffmpeg/ASS/Pillow implementation,
+# scripts/make_herald_q8x4.py). Project layout (committed to this repo):
+#   projects/<project>/source.mp4  (or the video named in clips.json)
+#   projects/<project>/clips.json
+#   projects/<project>/work/transcript.json   (word timings, for captions)
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project folder name under projects/"
+        required: true
+        type: string
+
+jobs:
+  clip-herald:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg and Pillow
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          pip install pillow
+
+      - name: Render Herald
+        run: |
+          P="projects/${{ inputs.project }}"
+          TRANSCRIPT=""
+          if [ -f "$P/work/transcript.json" ]; then TRANSCRIPT="--transcript $P/work/transcript.json"; fi
+          python3 scripts/make_herald_q8x4.py "$P/clips.json" $TRANSCRIPT --out "$P/out/"
+
+      - name: Upload clips
+        uses: actions/upload-artifact@v4
+        with:
+          name: clips-hasil
+          path: projects/${{ inputs.project }}/out/
+          if-no-files-found: error
