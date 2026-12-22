@@ -1,0 +1,19 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "handle": "@mozardclips",
+  "logo": "logo.png",
+  "logo_width_frac": 0.35
+ },
+ "clips": [
+  {
+   "id": "01",
+   "start": 2.0,
+   "end": 17.9,
+   "hook": "Thank you double stun",
+   "title": "Thank You for the Double Stun?! 😱",
+   "caption": "That double stun turned into a mega kill streak at The Herald Championship! #dota2 #heraldchampionship #doublestun",
+   "note": "Source 1_3.mp4 21.0-36.9s (segment source.mp4 = 19.0-38.9s). Batch 2026-12-23, duplicate audit: source never used before (aired: 1_2,2_4,2_1,2_3,3_1)."
+  }
+ ]
+}
