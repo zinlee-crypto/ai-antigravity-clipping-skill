@@ -1,0 +1,19 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "handle": "@mozardclips",
+  "logo": "logo.png",
+  "logo_width_frac": 0.35
+ },
+ "clips": [
+  {
+   "id": "02",
+   "start": 2.0,
+   "end": 17.5,
+   "hook": "Bro is clip farming",
+   "title": "Bro Is Clip Farming in Herald 😂",
+   "caption": "The casters caught him clip farming at The Herald Championship! #dota2 #heraldchampionship #clipfarming",
+   "note": "Source 3_1.mp4 32.0-47.5s (segment source.mp4 = 30.0-49.0s). Prepared 2026-12-18 afternoon, not rendered/uploaded."
+  }
+ ]
+}
