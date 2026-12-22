@@ -1,0 +1,19 @@
+{
+ "video": "source.mp4",
+ "style": {
+  "handle": "@mozardclips",
+  "logo": "logo.png",
+  "logo_width_frac": 0.35
+ },
+ "clips": [
+  {
+   "id": "02",
+   "start": 2.0,
+   "end": 17.4,
+   "hook": "The duel too much damage",
+   "title": "The Duel Did Too Much Damage?! 😱",
+   "caption": "The duel dealt too much damage and ended two-zero at The Herald Championship! #dota2 #heraldchampionship #duel",
+   "note": "Source 1_1.mp4 14.8-30.2s (segment source.mp4 = 12.8-32.2s). Batch 2026-12-23, duplicate audit: source never used before (aired: 1_2,2_4,2_1,2_3,3_1)."
+  }
+ ]
+}
