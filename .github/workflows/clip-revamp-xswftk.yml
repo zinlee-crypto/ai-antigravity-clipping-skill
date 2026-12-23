@@ -1,0 +1,65 @@
+name: Clip Revamp Najwa xswftk
+
+# Revamp sample gaya Nuwa (ffmpeg/ASS/Pillow, scripts/make_revamp_xswftk.py).
+# Terpicu push file unik ini / dispatch. Output: artifact clips-hasil +
+# commit-back out/ supaya bisa diunduh & di-QA.
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project folder name under projects/"
+        required: false
+        default: "najwaxswftk-revamp-b206"
+        type: string
+  push:
+    paths:
+      - ".github/workflows/clip-revamp-xswftk.yml"
+      - "scripts/make_revamp_xswftk.py"
+      - "projects/najwaxswftk-revamp-b206/**"
+
+permissions:
+  contents: write
+
+jobs:
+  clip-revamp-xswftk:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg and Pillow
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          pip install pillow
+
+      - name: Render revamp xswftk
+        run: |
+          P="projects/najwaxswftk-revamp-b206"
+          python3 scripts/make_revamp_xswftk.py "$P/clips.json" --transcript "$P/work/transcript.json" --out "$P/out/"
+          ls -la "$P/out/"
+
+      - name: Upload clips
+        uses: actions/upload-artifact@v4
+        with:
+          name: clips-hasil
+          path: projects/najwaxswftk-revamp-b206/out/
+          if-no-files-found: error
+
+      - name: Commit output back for QA download
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projects/najwaxswftk-revamp-b206/out/clip-revamp-b206.mp4 projects/najwaxswftk-revamp-b206/out/manifest.json projects/najwaxswftk-revamp-b206/out/contact-sheet.jpg projects/najwaxswftk-revamp-b206/out/qa-*.jpg
+          git diff --cached --quiet && echo "nothing to commit" && exit 0
+          git commit -m "revamp sample xswftk output [skip ci]"
+          for i in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main || true
+            sleep 5
+          done
+          echo "push output gagal setelah 3x" && exit 1
