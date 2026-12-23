@@ -1,0 +1,204 @@
+{
+ "style": {
+  "campaign": "Freecash Christmas Express",
+  "handle": "@mozardclips"
+ },
+ "clips": [
+  {
+   "id": "revamp-b203",
+   "video": "../najwaq7x4-b203-battery/source.mp4",
+   "transcript": "work/transcript-revamp-b203.json",
+   "segments": [
+    [
+     0.8,
+     3.4
+    ],
+    [
+     11.7,
+     20.2
+    ]
+   ],
+   "focus_x": 0.5,
+   "punch_t": 6.5,
+   "hook_lines": [
+    "IF THIS BATTERY DIES",
+    "NO STREAM",
+    "97% OR 30%?"
+   ],
+   "title": "No Battery Means No Stream 🎅",
+   "caption": "Benji warns that a dead battery means no stream on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "revamp stok 2026-12-24 gaya Nuwa dari najwaq7x4-b203-battery; segmen padat buang jeda; TANPA upload/submit sampai QA lolos"
+  },
+  {
+   "id": "revamp-b204",
+   "video": "../najwaq7x4-b204-silent-pain/source.mp4",
+   "transcript": "work/transcript-revamp-b204.json",
+   "segments": [
+    [
+     0.0,
+     6.2
+    ],
+    [
+     12.0,
+     18.9
+    ]
+   ],
+   "focus_x": 0.45,
+   "punch_t": 11.6,
+   "hook_lines": [
+    "A FAILED ATTEMPT",
+    "CERTIFICATE?!",
+    "HE GOES SILENT IN PAIN"
+   ],
+   "title": "Santa Goes Silent When It Hurts 🎅",
+   "caption": "Benji says he goes completely silent in pain on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "revamp stok 2026-12-24 gaya Nuwa dari najwaq7x4-b204-silent-pain; segmen padat buang jeda; TANPA upload/submit sampai QA lolos"
+  },
+  {
+   "id": "revamp-b205",
+   "video": "../najwaq7x4-b205-wack-cameraman/source.mp4",
+   "transcript": "work/transcript-revamp-b205.json",
+   "segments": [
+    [
+     0.0,
+     4.0
+    ],
+    [
+     13.4,
+     16.2
+    ],
+    [
+     18.6,
+     20.0
+    ]
+   ],
+   "focus_x": 0.55,
+   "punch_t": 6.1,
+   "hook_lines": [
+    "SANTA HAS A",
+    "WACK CAMERAMAN",
+    "HOW FAR IS HE?!"
+   ],
+   "title": "Santa Has a Wack Cameraman 🎅",
+   "caption": "Benji calls out his wack cameraman from across the street on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "revamp stok 2026-12-24 gaya Nuwa dari najwaq7x4-b205-wack-cameraman; segmen padat buang jeda; TANPA upload/submit sampai QA lolos"
+  },
+  {
+   "id": "revamp-b207",
+   "video": "../najwaq7x4-b207-only-day-one/source.mp4",
+   "transcript": "work/transcript-revamp-b207.json",
+   "segments": [
+    [
+     3.9,
+     13.0
+    ]
+   ],
+   "focus_x": 0.45,
+   "punch_t": 7.0,
+   "hook_lines": [
+    "I'M DEAD",
+    "EXTREMELY EXHAUSTED",
+    "ONLY DAY ONE"
+   ],
+   "title": "Santa Is Dead on Day One 🎅",
+   "caption": "Benji is extremely exhausted and it is only day one of the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "revamp stok 2026-12-24 gaya Nuwa dari najwaq7x4-b207-only-day-one; segmen padat buang jeda; TANPA upload/submit sampai QA lolos"
+  },
+  {
+   "id": "revamp-b301",
+   "video": "../najwam4k8-b301-stink-outfit/source.mp4",
+   "transcript": "work/transcript-revamp-b301.json",
+   "segments": [
+    [
+     11.9,
+     20.1
+    ]
+   ],
+   "focus_x": 0.5,
+   "punch_t": 7.6,
+   "hook_lines": [
+    "WEARING SANTA",
+    "FOR 24 DAYS",
+    "THAT'S GONNA STINK"
+   ],
+   "title": "Santa Has to Wear This for 24 Days 🎅",
+   "caption": "Max realizes Benji will wear the Santa outfit for 24 days on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #santa",
+   "note": "revamp stok 2026-12-24 gaya Nuwa dari najwam4k8-b301-stink-outfit; segmen padat buang jeda; TANPA upload/submit sampai QA lolos"
+  },
+  {
+   "id": "revamp-b302",
+   "video": "../najwam4k8-b302-spilled-coffee/source.mp4",
+   "transcript": "work/transcript-revamp-b302.json",
+   "segments": [
+    [
+     0.0,
+     2.1
+    ],
+    [
+     11.5,
+     19.0
+    ]
+   ],
+   "focus_x": 0.55,
+   "punch_t": 2.5,
+   "hook_lines": [
+    "OH I SPILLED",
+    "THE COFFEE",
+    "EVERYWHERE"
+   ],
+   "title": "Santa Spilled Something in the Cafe 🎅",
+   "caption": "Benji spills his coffee everywhere in the cafe on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "revamp stok 2026-12-24 gaya Nuwa dari najwam4k8-b302-spilled-coffee; segmen padat buang jeda; TANPA upload/submit sampai QA lolos"
+  },
+  {
+   "id": "revamp-b303",
+   "video": "../najwam4k8-b303-yawn-weird/source.mp4",
+   "transcript": "work/transcript-revamp-b303.json",
+   "segments": [
+    [
+     1.5,
+     7.1
+    ],
+    [
+     11.4,
+     15.0
+    ]
+   ],
+   "focus_x": 0.5,
+   "punch_t": 7.3,
+   "hook_lines": [
+    "YOU YAWN",
+    "WEIRD",
+    "SANTA WOULDN'T DO THAT"
+   ],
+   "title": "Max Says Santa Yawns Weird 🎅",
+   "caption": "Max teases Benji about how he yawns on the Freecash Christmas Express, so watch the livestream and cheer them on! #freecash #christmasexpress #santa",
+   "note": "revamp stok 2026-12-24 gaya Nuwa dari najwam4k8-b303-yawn-weird; segmen padat buang jeda; TANPA upload/submit sampai QA lolos"
+  },
+  {
+   "id": "revamp-b304",
+   "video": "../najwam4k8-b304-forearms/source.mp4",
+   "transcript": "work/transcript-revamp-b304.json",
+   "segments": [
+    [
+     0.0,
+     5.4
+    ],
+    [
+     7.6,
+     11.9
+    ]
+   ],
+   "focus_x": 0.62,
+   "punch_t": 5.9,
+   "hook_lines": [
+    "WHY IS NOBODY",
+    "TALKING ABOUT",
+    "MY FOREARMS"
+   ],
+   "title": "Santa Wants Chat to Notice Something 🎅",
+   "caption": "Benji wants the chat to notice his chimney-climbing forearms on the Freecash Christmas Express, so watch the livestream and cheer him on! #freecash #christmasexpress #benji",
+   "note": "revamp stok 2026-12-24 gaya Nuwa dari najwam4k8-b304-forearms; segmen padat buang jeda; TANPA upload/submit sampai QA lolos"
+  }
+ ]
+}
