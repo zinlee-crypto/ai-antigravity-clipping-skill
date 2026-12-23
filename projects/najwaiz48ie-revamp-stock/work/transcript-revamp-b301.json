@@ -1,0 +1,139 @@
+{
+ "words": [
+  {
+   "word": "we",
+   "start": 0.08,
+   "end": 0.22
+  },
+  {
+   "word": "need",
+   "start": 0.22,
+   "end": 0.34
+  },
+  {
+   "word": "to",
+   "start": 0.34,
+   "end": 0.42
+  },
+  {
+   "word": "put",
+   "start": 0.42,
+   "end": 0.56
+  },
+  {
+   "word": "some",
+   "start": 0.56,
+   "end": 0.74
+  },
+  {
+   "word": "Ws",
+   "start": 0.74,
+   "end": 1.1
+  },
+  {
+   "word": "in",
+   "start": 1.1,
+   "end": 1.18
+  },
+  {
+   "word": "the",
+   "start": 1.18,
+   "end": 1.3
+  },
+  {
+   "word": "chat",
+   "start": 1.3,
+   "end": 1.44
+  },
+  {
+   "word": "for",
+   "start": 1.44,
+   "end": 1.62
+  },
+  {
+   "word": "this",
+   "start": 1.62,
+   "end": 1.78
+  },
+  {
+   "word": "man.",
+   "start": 1.78,
+   "end": 2.04
+  },
+  {
+   "word": "He's",
+   "start": 2.32,
+   "end": 2.42
+  },
+  {
+   "word": "wearing",
+   "start": 2.42,
+   "end": 2.6
+  },
+  {
+   "word": "the",
+   "start": 2.6,
+   "end": 2.78
+  },
+  {
+   "word": "Santa",
+   "start": 2.78,
+   "end": 3.0
+  },
+  {
+   "word": "outfit",
+   "start": 3.0,
+   "end": 3.26
+  },
+  {
+   "word": "now",
+   "start": 3.26,
+   "end": 3.52
+  },
+  {
+   "word": "for",
+   "start": 3.52,
+   "end": 3.66
+  },
+  {
+   "word": "24",
+   "start": 3.66,
+   "end": 3.94
+  },
+  {
+   "word": "days.",
+   "start": 3.94,
+   "end": 4.3
+  },
+  {
+   "word": "Am",
+   "start": 5.48,
+   "end": 5.62
+  },
+  {
+   "word": "I?",
+   "start": 5.62,
+   "end": 5.78
+  },
+  {
+   "word": "Yeah.",
+   "start": 6.26,
+   "end": 6.48
+  },
+  {
+   "word": "That's",
+   "start": 7.26,
+   "end": 7.48
+  },
+  {
+   "word": "gonna",
+   "start": 7.48,
+   "end": 7.58
+  },
+  {
+   "word": "stink.",
+   "start": 7.58,
+   "end": 7.92
+  }
+ ]
+}

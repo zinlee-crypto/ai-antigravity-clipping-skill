@@ -1,0 +1,179 @@
+{
+ "words": [
+  {
+   "word": "What",
+   "start": 0.1,
+   "end": 0.22
+  },
+  {
+   "word": "changed?",
+   "start": 0.22,
+   "end": 0.98
+  },
+  {
+   "word": "Why",
+   "start": 1.38,
+   "end": 1.38
+  },
+  {
+   "word": "is",
+   "start": 1.38,
+   "end": 1.86
+  },
+  {
+   "word": "it",
+   "start": 1.86,
+   "end": 2.0
+  },
+  {
+   "word": "charging",
+   "start": 2.0,
+   "end": 2.22
+  },
+  {
+   "word": "now?",
+   "start": 2.22,
+   "end": 2.54
+  },
+  {
+   "word": "Let's",
+   "start": 2.73,
+   "end": 2.97
+  },
+  {
+   "word": "check",
+   "start": 2.97,
+   "end": 3.11
+  },
+  {
+   "word": "it",
+   "start": 3.11,
+   "end": 3.27
+  },
+  {
+   "word": "in",
+   "start": 3.27,
+   "end": 3.39
+  },
+  {
+   "word": "the",
+   "start": 3.39,
+   "end": 3.57
+  },
+  {
+   "word": "van.",
+   "start": 3.57,
+   "end": 3.67
+  },
+  {
+   "word": "Yeah",
+   "start": 5.41,
+   "end": 5.55
+  },
+  {
+   "word": "but",
+   "start": 5.55,
+   "end": 5.69
+  },
+  {
+   "word": "if",
+   "start": 5.69,
+   "end": 5.91
+  },
+  {
+   "word": "this",
+   "start": 5.91,
+   "end": 6.07
+  },
+  {
+   "word": "runs",
+   "start": 6.07,
+   "end": 6.23
+  },
+  {
+   "word": "out",
+   "start": 6.23,
+   "end": 6.39
+  },
+  {
+   "word": "of",
+   "start": 6.39,
+   "end": 6.49
+  },
+  {
+   "word": "battery",
+   "start": 6.49,
+   "end": 6.65
+  },
+  {
+   "word": "we",
+   "start": 6.65,
+   "end": 6.87
+  },
+  {
+   "word": "have",
+   "start": 6.87,
+   "end": 6.99
+  },
+  {
+   "word": "no",
+   "start": 6.99,
+   "end": 7.15
+  },
+  {
+   "word": "stream.",
+   "start": 7.15,
+   "end": 7.39
+  },
+  {
+   "word": "But",
+   "start": 8.41,
+   "end": 8.41
+  },
+  {
+   "word": "we",
+   "start": 8.41,
+   "end": 8.55
+  },
+  {
+   "word": "have",
+   "start": 8.55,
+   "end": 8.71
+  },
+  {
+   "word": "97%.",
+   "start": 8.71,
+   "end": 9.69
+  },
+  {
+   "word": "No",
+   "start": 9.69,
+   "end": 9.93
+  },
+  {
+   "word": "but",
+   "start": 9.93,
+   "end": 10.13
+  },
+  {
+   "word": "we",
+   "start": 10.13,
+   "end": 10.23
+  },
+  {
+   "word": "have",
+   "start": 10.23,
+   "end": 10.37
+  },
+  {
+   "word": "30",
+   "start": 10.37,
+   "end": 10.73
+  },
+  {
+   "word": "%",
+   "start": 10.73,
+   "end": 11.01
+  }
+ ]
+}

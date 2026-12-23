@@ -1,0 +1,139 @@
+{
+ "words": [
+  {
+   "word": "I'm",
+   "start": 0.18,
+   "end": 0.36
+  },
+  {
+   "word": "dead.",
+   "start": 0.36,
+   "end": 0.56
+  },
+  {
+   "word": "Guys,",
+   "start": 0.68,
+   "end": 0.92
+  },
+  {
+   "word": "we're",
+   "start": 1.06,
+   "end": 1.12
+  },
+  {
+   "word": "exhausted.",
+   "start": 1.12,
+   "end": 1.48
+  },
+  {
+   "word": "Guys,",
+   "start": 2.52,
+   "end": 2.8
+  },
+  {
+   "word": "this",
+   "start": 2.96,
+   "end": 3.02
+  },
+  {
+   "word": "is",
+   "start": 3.02,
+   "end": 3.12
+  },
+  {
+   "word": "more",
+   "start": 3.12,
+   "end": 3.58
+  },
+  {
+   "word": "intense",
+   "start": 3.58,
+   "end": 3.82
+  },
+  {
+   "word": "than",
+   "start": 3.82,
+   "end": 4.08
+  },
+  {
+   "word": "we",
+   "start": 4.08,
+   "end": 4.22
+  },
+  {
+   "word": "thought.",
+   "start": 4.22,
+   "end": 4.34
+  },
+  {
+   "word": "We're",
+   "start": 4.42,
+   "end": 4.58
+  },
+  {
+   "word": "extremely",
+   "start": 4.58,
+   "end": 4.96
+  },
+  {
+   "word": "exhausted.",
+   "start": 4.96,
+   "end": 5.44
+  },
+  {
+   "word": "This",
+   "start": 6.18,
+   "end": 6.56
+  },
+  {
+   "word": "is",
+   "start": 6.56,
+   "end": 6.7
+  },
+  {
+   "word": "only",
+   "start": 6.7,
+   "end": 6.78
+  },
+  {
+   "word": "the",
+   "start": 6.78,
+   "end": 6.98
+  },
+  {
+   "word": "first",
+   "start": 6.98,
+   "end": 7.12
+  },
+  {
+   "word": "day.",
+   "start": 7.12,
+   "end": 7.4
+  },
+  {
+   "word": "I",
+   "start": 7.54,
+   "end": 7.7
+  },
+  {
+   "word": "barely",
+   "start": 7.7,
+   "end": 8.06
+  },
+  {
+   "word": "slept",
+   "start": 8.06,
+   "end": 8.42
+  },
+  {
+   "word": "last",
+   "start": 8.42,
+   "end": 8.66
+  },
+  {
+   "word": "night.",
+   "start": 8.66,
+   "end": 9.08
+  }
+ ]
+}

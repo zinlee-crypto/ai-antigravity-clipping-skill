@@ -1,0 +1,259 @@
+{
+ "words": [
+  {
+   "word": "first?",
+   "start": 0.05,
+   "end": 0.25
+  },
+  {
+   "word": "He",
+   "start": 0.39,
+   "end": 0.51
+  },
+  {
+   "word": "should",
+   "start": 0.51,
+   "end": 0.65
+  },
+  {
+   "word": "give",
+   "start": 0.65,
+   "end": 0.81
+  },
+  {
+   "word": "you",
+   "start": 0.81,
+   "end": 1.07
+  },
+  {
+   "word": "a",
+   "start": 1.07,
+   "end": 1.39
+  },
+  {
+   "word": "failed",
+   "start": 1.39,
+   "end": 1.63
+  },
+  {
+   "word": "attempt",
+   "start": 1.63,
+   "end": 1.91
+  },
+  {
+   "word": "certificate.",
+   "start": 1.91,
+   "end": 2.43
+  },
+  {
+   "word": "Yeah",
+   "start": 2.77,
+   "end": 2.89
+  },
+  {
+   "word": "that's",
+   "start": 2.89,
+   "end": 3.21
+  },
+  {
+   "word": "funny.",
+   "start": 3.21,
+   "end": 3.47
+  },
+  {
+   "word": "You",
+   "start": 3.97,
+   "end": 4.07
+  },
+  {
+   "word": "made",
+   "start": 4.07,
+   "end": 4.19
+  },
+  {
+   "word": "it",
+   "start": 4.19,
+   "end": 4.31
+  },
+  {
+   "word": "look",
+   "start": 4.31,
+   "end": 4.41
+  },
+  {
+   "word": "painless.",
+   "start": 4.41,
+   "end": 4.71
+  },
+  {
+   "word": "You",
+   "start": 4.79,
+   "end": 4.83
+  },
+  {
+   "word": "have",
+   "start": 4.83,
+   "end": 4.93
+  },
+  {
+   "word": "a",
+   "start": 4.93,
+   "end": 5.03
+  },
+  {
+   "word": "high",
+   "start": 5.03,
+   "end": 5.17
+  },
+  {
+   "word": "tolerance",
+   "start": 5.17,
+   "end": 5.41
+  },
+  {
+   "word": "for",
+   "start": 5.41,
+   "end": 5.63
+  },
+  {
+   "word": "spicy",
+   "start": 5.63,
+   "end": 5.79
+  },
+  {
+   "word": "food.",
+   "start": 5.79,
+   "end": 6.15
+  },
+  {
+   "word": "Like",
+   "start": 6.29,
+   "end": 6.29
+  },
+  {
+   "word": "expressive",
+   "start": 6.29,
+   "end": 6.71
+  },
+  {
+   "word": "eater.",
+   "start": 6.71,
+   "end": 7.05
+  },
+  {
+   "word": "I'm",
+   "start": 7.37,
+   "end": 7.41
+  },
+  {
+   "word": "just",
+   "start": 7.41,
+   "end": 7.55
+  },
+  {
+   "word": "like",
+   "start": 7.55,
+   "end": 7.83
+  },
+  {
+   "word": "if",
+   "start": 7.83,
+   "end": 8.39
+  },
+  {
+   "word": "I've",
+   "start": 8.39,
+   "end": 8.55
+  },
+  {
+   "word": "ever",
+   "start": 8.55,
+   "end": 8.73
+  },
+  {
+   "word": "shocked",
+   "start": 8.73,
+   "end": 9.09
+  },
+  {
+   "word": "or",
+   "start": 9.09,
+   "end": 9.27
+  },
+  {
+   "word": "scared",
+   "start": 9.27,
+   "end": 9.61
+  },
+  {
+   "word": "or",
+   "start": 9.61,
+   "end": 9.99
+  },
+  {
+   "word": "like",
+   "start": 9.99,
+   "end": 10.19
+  },
+  {
+   "word": "in",
+   "start": 10.19,
+   "end": 10.29
+  },
+  {
+   "word": "a",
+   "start": 10.29,
+   "end": 10.41
+  },
+  {
+   "word": "lot",
+   "start": 10.41,
+   "end": 10.53
+  },
+  {
+   "word": "of",
+   "start": 10.53,
+   "end": 10.65
+  },
+  {
+   "word": "pain",
+   "start": 10.65,
+   "end": 10.79
+  },
+  {
+   "word": "I'm",
+   "start": 10.79,
+   "end": 10.97
+  },
+  {
+   "word": "just",
+   "start": 10.97,
+   "end": 11.11
+  },
+  {
+   "word": "like",
+   "start": 11.11,
+   "end": 11.33
+  },
+  {
+   "word": "really",
+   "start": 11.33,
+   "end": 11.57
+  },
+  {
+   "word": "silent",
+   "start": 11.57,
+   "end": 11.93
+  },
+  {
+   "word": "about",
+   "start": 11.93,
+   "end": 12.25
+  },
+  {
+   "word": "it.",
+   "start": 12.25,
+   "end": 12.89
+  }
+ ]
+}
