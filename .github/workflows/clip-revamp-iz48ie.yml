@@ -1,0 +1,53 @@
+name: Clip Revamp Stock Najwa iz48ie
+
+# Revamp stok 8 klip gaya Nuwa (ffmpeg/ASS/Pillow,
+# scripts/make_revamp_iz48ie.py). Terpicu push file unik ini / dispatch.
+# Output HANYA artifact clips-hasil (tanpa commit-back: out/ ter-ignore
+# .gitignore dan step itu gagal di run sample 51451609450).
+
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project folder name under projects/"
+        required: false
+        default: "najwaiz48ie-revamp-stock"
+        type: string
+  push:
+    paths:
+      - ".github/workflows/clip-revamp-iz48ie.yml"
+      - "scripts/make_revamp_iz48ie.py"
+      - "projects/najwaiz48ie-revamp-stock/**"
+
+permissions:
+  contents: read
+
+jobs:
+  clip-revamp-iz48ie:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ffmpeg and Pillow
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-dejavu-core
+          pip install pillow
+
+      - name: Render revamp stock iz48ie (8 clips)
+        run: |
+          P="projects/najwaiz48ie-revamp-stock"
+          python3 scripts/make_revamp_iz48ie.py "$P/clips.json" --out "$P/out/"
+          ls -la "$P/out/"
+          test "$(ls "$P/out/"clip-revamp-*.mp4 | wc -l)" -eq 8
+
+      - name: Upload clips
+        uses: actions/upload-artifact@v4
+        with:
+          name: clips-hasil
+          path: projects/najwaiz48ie-revamp-stock/out/
+          if-no-files-found: error
